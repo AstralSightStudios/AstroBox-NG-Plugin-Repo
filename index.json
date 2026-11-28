@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T14:27:00.560Z",
+  "generatedAt": "2026-11-28T18:22:27.644Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -545,7 +545,7 @@
       "manifest": {
         "name": "甜蜜女友2导入器",
         "icon": "icon.png",
-        "version": "4.6.3",
+        "version": "4.6.12",
         "description": "把《甜蜜女友2》的章节图片同步到手环，并管理存档、阅读统计与云存档（HTML 界面 · API Level 4）",
         "author": "其核",
         "website": "https://miband.qihe0507.top/",
@@ -1175,7 +1175,7 @@
       "manifest": {
         "name": "微风天气同步器",
         "icon": "icon.png",
-        "version": "0.7.1",
+        "version": "0.8.0",
         "description": "用于向手表端微风天气同步天气数据",
         "author": "Solan",
         "website": "https://weather.solan.work",
@@ -1560,6 +1560,56 @@
           "http-server"
         ],
         "additional_files": []
+      }
+    },
+    {
+      "repo": "https://raw.githubusercontent.com/Solan-486/AstroBox-NG-Plugin-Repo-SoDictionary/refs/heads/main/",
+      "folder": "release",
+      "manifest": {
+        "name": "So词典同步器",
+        "icon": "icon.png",
+        "version": "0.1.0",
+        "description": "So词典配套插件，可提供与同步器相近的功能",
+        "author": "Solan",
+        "website": "https://cdn.solan.work/SoDictionary/",
+        "entry": "plugin.wasm",
+        "wasi_version": 3,
+        "api_level": 4,
+        "permissions": [
+          "network",
+          "device",
+          "thirdpartyapp",
+          "interconnect",
+          "register_interconnect_recv",
+          "http-server"
+        ],
+        "additional_files": [
+          "lexicon/ja-zh.idx",
+          "lexicon/ja-zh.dat",
+          "lexicon/en-zh.idx",
+          "lexicon/en-zh.dat",
+          "lexicon/classical-zh.idx",
+          "lexicon/classical-zh.dat",
+          "lexicon/ru-zh.idx",
+          "lexicon/ru-zh.dat",
+          "lexicon/de-zh.idx",
+          "lexicon/de-zh.dat",
+          "lexicon/notices/classical-zh/LICENSES.txt",
+          "lexicon/notices/classical-zh/SOURCES.txt",
+          "lexicon/notices/de-zh/LICENSES.txt",
+          "lexicon/notices/de-zh/SOURCES.txt",
+          "lexicon/notices/en-zh/ECDICT-EXPANSION-MIT.txt",
+          "lexicon/notices/en-zh/EXPANSION-SOURCE.txt",
+          "lexicon/notices/en-zh/LICENSES.txt",
+          "lexicon/notices/en-zh/SOURCES.txt",
+          "lexicon/notices/ja-zh/EXPANSION-SOURCE.txt",
+          "lexicon/notices/ja-zh/LICENSES.txt",
+          "lexicon/notices/ja-zh/OPEN-ANKI-MIT.txt",
+          "lexicon/notices/ja-zh/SOURCES.txt",
+          "lexicon/notices/ja-zh/STEPHENMK-CC-BY-SA-4.0.txt",
+          "lexicon/notices/ru-zh/LICENSES.txt",
+          "lexicon/notices/ru-zh/SOURCES.txt"
+        ]
       }
     }
   ]
