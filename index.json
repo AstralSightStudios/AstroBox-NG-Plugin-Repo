@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T03:03:35.736Z",
+  "generatedAt": "2026-11-29T04:38:38.729Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -1632,6 +1632,29 @@
           "register_interconnect_recv",
           "dialog",
           "clipboard"
+        ],
+        "additional_files": []
+      }
+    },
+    {
+      "repo": "https://raw.githubusercontent.com/IKUN-CXKPRO/timetable-astrobox-plugin/refs/heads/main/",
+      "folder": "dist",
+      "manifest": {
+        "name": "环间课程表同步",
+        "icon": "icon.png",
+        "version": "0.1.4",
+        "description": "编辑、导入导出并同步环间课程表模块数据。",
+        "author": "IKUN_CXKPRO",
+        "website": "",
+        "entry": "timetable_astrobox_plugin.wasm",
+        "wasi_version": 3,
+        "api_level": 4,
+        "permissions": [
+          "request",
+          "register_transport_recv",
+          "device",
+          "clipboard.read",
+          "clipboard.write"
         ],
         "additional_files": []
       }
