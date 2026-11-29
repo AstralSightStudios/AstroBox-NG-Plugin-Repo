@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T22:23:40.790Z",
+  "generatedAt": "2026-11-29T03:03:35.736Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -1610,6 +1610,30 @@
           "lexicon/notices/ru-zh/LICENSES.txt",
           "lexicon/notices/ru-zh/SOURCES.txt"
         ]
+      }
+    },
+    {
+      "repo": "https://raw.githubusercontent.com/O-O1112/band-notes/refs/heads/main/",
+      "folder": "astrobox-plugin/dist",
+      "manifest": {
+        "name": "腕上便签同步助手",
+        "icon": "icon.png",
+        "version": "1.0.0",
+        "description": "《腕上便签》可选配套插件：支持将手机或电脑文字、剪贴板与 TXT/MD 文档一键推入手环阅读，并支持将手环便签备份导出（不装插件手环端也可 100% 纯离线独立运行）",
+        "author": "O-O1112",
+        "website": "https://github.com/O-O1112",
+        "entry": "band_notes_sync.wasm",
+        "wasi_version": 2,
+        "api_level": 3,
+        "permissions": [
+          "device",
+          "interconnect",
+          "thirdpartyapp",
+          "register_interconnect_recv",
+          "dialog",
+          "clipboard"
+        ],
+        "additional_files": []
       }
     }
   ]
