@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T16:45:30.522Z",
+  "generatedAt": "2026-11-30T01:48:37.234Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -1082,8 +1082,8 @@
       "manifest": {
         "name": "腕记同步",
         "icon": "icon.png",
-        "version": "0.2.0",
-        "description": "读取、复制、导出手环上「腕记」的记事，也能把手机上写好的文字发到手环。",
+        "version": "0.3.0",
+        "description": "在手机上看、改、置顶、删除手环上「腕记」的记事，新建发到手环，复制或导出成 Markdown。",
         "author": "Wildchiken",
         "website": "https://github.com/Wildchiken/WristNote-Sync-AstroBox-Plugin",
         "entry": "wristnote_sync.wasm",
