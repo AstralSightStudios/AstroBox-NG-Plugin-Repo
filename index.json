@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T05:26:49.926Z",
+  "generatedAt": "2026-12-02T14:42:09.878Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -1692,6 +1692,28 @@
           "web/icon.png",
           "web/fonts"
         ]
+      }
+    },
+    {
+      "repo": "https://raw.githubusercontent.com/HazeNoTea/HNT_AshenOath_plugin/refs/heads/main/",
+      "folder": "dist",
+      "manifest": {
+        "name": "灰烬誓约同步器",
+        "icon": "icon.png",
+        "version": "1.1.2",
+        "description": "把灰烬誓约的存档导出到手机，或从手机导入到手环",
+        "author": "HazeNoTea",
+        "website": "https://hazenotea.github.io/HNT-PW/post/ashen-oath.html",
+        "entry": "plugin.wasm",
+        "wasi_version": 3,
+        "api_level": 4,
+        "permissions": [
+          "device",
+          "thirdpartyapp",
+          "interconnect",
+          "register_interconnect_recv"
+        ],
+        "additional_files": []
       }
     }
   ]
