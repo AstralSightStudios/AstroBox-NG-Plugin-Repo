@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T14:57:11.047Z",
+  "generatedAt": "2026-12-02T15:16:19.094Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -3023,6 +3023,27 @@
           "packs/記者会見.jpg",
           "packs/黒帯.jpg"
         ]
+      }
+    },
+    {
+      "repo": "https://raw.githubusercontent.com/Alittlejelly/piaolingge-plugin/refs/heads/main/",
+      "folder": "dist",
+      "manifest": {
+        "name": "票灵阁推送器",
+        "icon": "icon.png",
+        "version": "1.0.0",
+        "description": "把票夹里的取餐码 / 取件码 / 各类票券推送到小米手环 Pro 的「票灵阁」快应用；票夹可与手环双向同步，按票种给不同录入字段，二维码与演唱会封面都从图片导入",
+        "author": "一個小果冻",
+        "website": "https://github.com/Alittlejelly/piaolingge-plugin",
+        "entry": "piaolingge_band_sync.wasm",
+        "wasi_version": 2,
+        "api_level": 4,
+        "permissions": [
+          "device",
+          "interconnect",
+          "register_interconnect_recv"
+        ],
+        "additional_files": []
       }
     }
   ]
