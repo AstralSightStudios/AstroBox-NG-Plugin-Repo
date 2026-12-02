@@ -69,3 +69,4 @@ https://raw.githubusercontent.com/Solan-486/AstroBox-NG-Plugin-Repo-SoDictionary
 https://raw.githubusercontent.com/O-O1112/band-notes/refs/heads/main/
 https://raw.githubusercontent.com/IKUN-CXKPRO/timetable-astrobox-plugin/refs/heads/main/
 https://raw.githubusercontent.com/qihe114514/cafestella-import/refs/heads/main/
+https://raw.githubusercontent.com/HazeNoTea/HNT_AshenOath_plugin/refs/heads/main/
