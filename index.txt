@@ -72,3 +72,4 @@ https://raw.githubusercontent.com/qihe114514/cafestella-import/refs/heads/main/
 https://raw.githubusercontent.com/HazeNoTea/HNT_AshenOath_plugin/refs/heads/main/
 https://raw.githubusercontent.com/hdhdhdhdh1551/amakano3-importer-plugin/refs/heads/main/
 https://raw.githubusercontent.com/Alittlejelly/piaolingge-plugin/refs/heads/main/
+https://raw.githubusercontent.com/hdhdhdhdh1551/riddlejoker-importer-plugin/refs/heads/main/
