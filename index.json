@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T07:33:17.351Z",
+  "generatedAt": "2026-12-04T16:40:20.813Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -849,8 +849,8 @@
       "manifest": {
         "name": "Nexio课程表推送器",
         "icon": "icon.png",
-        "version": "1.0.2",
-        "description": "导入课表至Nexio手环端，支持导入JSON/ics文件；也可从手环提取已同步的课表并保存为JSON",
+        "version": "1.0.3",
+        "description": "导入课表至Nexio手环端，支持JSON/ics文件；也可在插件内用输入框新建课表，或从手环提取已同步的课表并保存为JSON",
         "author": "一個小果冻",
         "website": "https://haozai000.github.io/NexioSchedule/",
         "entry": "nexio_band_sync.wasm",
@@ -1105,7 +1105,7 @@
       "manifest": {
         "name": "雪碧同步器",
         "icon": "icon.png",
-        "version": "1.0.1",
+        "version": "1.0.2",
         "description": "为雪碧的游戏提供代理联网 激活传输等功能",
         "author": "雪碧",
         "website": "https://xbgw.sxb.asia",
@@ -1222,7 +1222,7 @@
       "manifest": {
         "name": "腕读同步",
         "icon": "icon.png",
-        "version": "0.2.6",
+        "version": "0.2.7",
         "description": "把 RSS / Atom 订阅的文章同步到手环上的「腕读」，同步一次，离线慢慢看。",
         "author": "Wildchiken",
         "website": "",
@@ -1497,13 +1497,13 @@
       "repo": "https://raw.githubusercontent.com/Hobjl-lian/panfang-astrobox-plugin/refs/heads/main/",
       "folder": "dist",
       "manifest": {
-        "name": "盘坊视频表盘",
+        "name": "盘坊工具箱",
         "icon": "icon.png",
-        "version": "0.1.6",
-        "description": "把盘坊的视频表盘制作页接进 AstroBox：选视频、截取片段，生成后直接安装到手表。需要 AstroBox 2.2.6 或更高版本。",
+        "version": "1.0.1",
+        "description": "盘坊延伸功能汇总：支持视频表盘与景深表盘制作，生成后自动进入 AstroBox 安装队列。需要 AstroBox 2.2.6 或更高版本。",
         "author": "Hobjl",
         "website": "https://hobjl-shop.top",
-        "entry": "panfang_video_plugin.wasm",
+        "entry": "panfang_toolbox_plugin.wasm",
         "wasi_version": 3,
         "api_level": 4,
         "permissions": [
@@ -1667,7 +1667,7 @@
       "manifest": {
         "name": "星光咖啡馆导入器",
         "icon": "icon.png",
-        "version": "4.6.16",
+        "version": "4.6.18",
         "description": "同步《星光咖啡馆与死神之蝶》补全资源包，并管理存档、云同步与阅读统计（API Level 4）",
         "author": "其核",
         "website": "https://miband.qihe0507.top/",
@@ -1687,6 +1687,7 @@
         ],
         "additional_files": [
           "packs/adult00.pack",
+          "packs/adult01.pack",
           "packs/index.json",
           "packs/cloud-config.json",
           "web/icon.png",
