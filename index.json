@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T09:51:56.003Z",
+  "generatedAt": "2026-12-04T07:33:17.351Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -984,8 +984,8 @@
       "manifest": {
         "name": "寻日图库同步助手",
         "icon": "icon.png",
-        "version": "1.1.2",
-        "description": "将本机与云端照片发送到寻日图库，管理手环照片和分类。",
+        "version": "1.2.0",
+        "description": "同步照片与漫画到寻日图库，整理漫画原稿、预览阅读效果并管理手环内容。",
         "author": "ycfeller",
         "website": "https://github.com/YcFeller/XunriPic",
         "entry": "xunripic_astrobox.wasm",
@@ -3031,9 +3031,9 @@
       "manifest": {
         "name": "票灵阁推送器",
         "icon": "icon.png",
-        "version": "1.0.0",
-        "description": "把票夹里的取餐码 / 取件码 / 各类票券推送到小米手环 Pro 的「票灵阁」快应用；票夹可与手环双向同步，按票种给不同录入字段，二维码与演唱会封面都从图片导入",
-        "author": "一個小果冻",
+        "version": "1.0.1",
+        "description": "把票夹里的取餐码 / 取件码 / 各类票券推送到小米手环的「票灵阁」快应用；票夹可与手环双向同步，按票种给不同录入字段，支持新增与编辑票券，二维码与演唱会封面都从图片导入",
+        "author": "一個小果凍",
         "website": "https://github.com/Alittlejelly/piaolingge-plugin",
         "entry": "piaolingge_band_sync.wasm",
         "wasi_version": 2,
@@ -3041,7 +3041,10 @@
         "permissions": [
           "device",
           "interconnect",
-          "register_interconnect_recv"
+          "register_interconnect_recv",
+          "dialog",
+          "clipboard.read",
+          "thirdpartyapp"
         ],
         "additional_files": []
       }
@@ -3052,9 +3055,9 @@
       "manifest": {
         "name": "谜语小丑导入器",
         "icon": "icon.png",
-        "version": "0.1.11",
+        "version": "0.1.12",
         "description": "把谜语小丑的 CG 图片推送到手环基础版",
-        "author": "美咕噜等我刷个",
+        "author": "等我刷个美咕噜",
         "website": "https://hdhdhdhdh1551.github.io/migulu-games/",
         "entry": "plugin.wasm",
         "wasi_version": 3,
