@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T22:36:43.006Z",
+  "generatedAt": "2026-12-06T03:51:19.265Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -3496,6 +3496,30 @@
           "register_interconnect_recv",
           "thirdpartyapp",
           "clipboard.write"
+        ],
+        "additional_files": []
+      }
+    },
+    {
+      "repo": "https://raw.githubusercontent.com/Sakurakilove/kageoto-astrobox-plugin/refs/heads/main/",
+      "folder": "dist",
+      "manifest": {
+        "name": "影律 KAGEOTO 直传",
+        "icon": "icon.png",
+        "version": "1.0.10",
+        "description": "适用于小米手环 11 标准版（固件 4.100.179）。可将影律快应用加入 AstroBox 安装队列，并导出配套 Canopus 模块文件。插件不能把模块提交到安装队列，模块需你保存后在队列中选择文件安装。安装模块前请先安装并启用 Canopus 模块管理器和蓝牙音频扩展模块。插件内置联网网桥和 CanopusConnect 歌曲直传，支持查看传输进度与日志。",
+        "author": "KAGEOTO",
+        "website": "https://github.com/Sakurakilove/kageoto-astrobox-plugin",
+        "entry": "kageoto_band11_connect.wasm",
+        "wasi_version": 3,
+        "api_level": 4,
+        "permissions": [
+          "canopusconnect.send",
+          "canopusconnect.listen",
+          "device",
+          "queue",
+          "interconnect",
+          "register_interconnect_recv"
         ],
         "additional_files": []
       }
