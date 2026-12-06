@@ -75,3 +75,4 @@ https://raw.githubusercontent.com/Alittlejelly/piaolingge-plugin/refs/heads/main
 https://raw.githubusercontent.com/hdhdhdhdh1551/riddlejoker-importer-plugin/refs/heads/main/
 https://raw.githubusercontent.com/Wildchiken/WristLedger-Sync-AstroBox-Plugin/refs/heads/main/
 https://raw.githubusercontent.com/Sakurakilove/kageoto-astrobox-plugin/refs/heads/main/
+https://raw.githubusercontent.com/hdhdhdhdh1551/hamidashi-importer-plugin/refs/heads/main/
