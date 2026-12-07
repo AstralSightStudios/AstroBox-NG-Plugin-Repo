@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T01:45:44.211Z",
+  "generatedAt": "2026-12-07T14:44:55.406Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -2197,7 +2197,6 @@
           "packs/ev_let_c12_01.jpg",
           "packs/ev_let_c12_02.jpg",
           "packs/ev_let_c12_03.jpg",
-          "packs/zev_com_c01_01.jpg",
           "packs/zev_com_c02_04.jpg",
           "packs/zev_kan_c03_02.jpg",
           "packs/zev_kan_c03_04.jpg",
@@ -2437,7 +2436,6 @@
           "packs/daifuku_04.jpg",
           "packs/ema.jpg",
           "packs/ema_sion.jpg",
-          "packs/ev_com_c01_01.jpg",
           "packs/ev_com_c02_01.jpg",
           "packs/ev_com_c02_08.jpg",
           "packs/ev_com_c02_09.jpg",
