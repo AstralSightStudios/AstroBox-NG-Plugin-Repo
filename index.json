@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T04:49:41.159Z",
+  "generatedAt": "2026-12-08T20:03:16.249Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -644,7 +644,7 @@
       "manifest": {
         "name": "环上方舟配置器",
         "icon": "icon.png",
-        "version": "1.1.0",
+        "version": "1.1.3",
         "description": "环上方舟资源包管理",
         "author": "SXM",
         "website": "https://github.com/SXM081115",
@@ -1335,7 +1335,7 @@
       "manifest": {
         "name": "环上终末地配置器",
         "icon": "icon.png",
-        "version": "1.0.0",
+        "version": "1.0.2",
         "description": "环上终末地（明日方舟：终末地）资源包管理：默认资源包 + 实时抓取 + 下发",
         "author": "SXM",
         "website": "https://github.com/SXM081115",
@@ -1360,7 +1360,7 @@
       "manifest": {
         "name": "BandBox辅助",
         "icon": "icon.png",
-        "version": "0.1.3",
+        "version": "0.2.0",
         "description": "LRC 歌词推送 + 动态口令（TOTP）账户同步：手机端选歌词或批量导入 otpauth:// 账户，与手环 BandBox 双向同步",
         "author": "BandBox",
         "website": "https://atomgit.com/gcw_MchqrexB/bandbox_helper",
@@ -2748,7 +2748,7 @@
       "manifest": {
         "name": "腕账同步",
         "icon": "icon.png",
-        "version": "0.1.0",
+        "version": "0.1.1",
         "description": "查看手环「腕账」的记录，导出表格，备份与恢复。",
         "author": "Wildchiken",
         "website": "https://github.com/Wildchiken/WristLedger-Sync-AstroBox-Plugin",
