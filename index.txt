@@ -77,3 +77,4 @@ https://raw.githubusercontent.com/Wildchiken/WristLedger-Sync-AstroBox-Plugin/re
 https://raw.githubusercontent.com/Sakurakilove/kageoto-astrobox-plugin/refs/heads/main/
 https://raw.githubusercontent.com/hdhdhdhdh1551/hamidashi-importer-plugin/refs/heads/main/
 https://raw.githubusercontent.com/LiYH2008/miband10pro-ai/refs/heads/main/
+https://raw.githubusercontent.com/OrPudding/NeoMusic-Band-AstroBox-Resource/refs/heads/main/
