@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T19:16:46.676Z",
+  "generatedAt": "2026-12-11T04:33:30.519Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -3044,6 +3044,30 @@
           "packs/scene-25c.jpg",
           "packs/trialend.jpg"
         ]
+      }
+    },
+    {
+      "repo": "https://raw.githubusercontent.com/LiYH2008/miband10pro-ai/refs/heads/main/",
+      "folder": "astrobox-plugin/dist",
+      "manifest": {
+        "name": "腕上AI伴侣",
+        "icon": "icon.png",
+        "version": "1.1.4",
+        "description": "腕上AI 快应用伴侣：在电脑上选择 OpenAI / Responses 端点、Base URL、API Key 与模型，一键推送到小米手环的 AI 聊天应用",
+        "author": "LiYH",
+        "website": "https://github.com/LiYH2008/miband10pro-ai",
+        "entry": "liyh_ai_companion.wasm",
+        "wasi_version": 3,
+        "api_level": 4,
+        "permissions": [
+          "interconnect",
+          "device",
+          "ui",
+          "thirdpartyapp",
+          "register_interconnect_recv",
+          "clipboard"
+        ],
+        "additional_files": []
       }
     }
   ]
