@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T10:55:44.762Z",
+  "generatedAt": "2026-12-12T11:46:48.522Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -545,7 +545,7 @@
       "manifest": {
         "name": "甜蜜女友2导入器",
         "icon": "icon.png",
-        "version": "4.6.14",
+        "version": "4.6.17",
         "description": "把《甜蜜女友2》的章节图片同步到手环，并管理存档、阅读统计与云存档（HTML 界面 · API Level 4）",
         "author": "其核",
         "website": "https://miband.qihe0507.top/",
@@ -599,8 +599,8 @@
       "manifest": {
         "name": "Kovela",
         "icon": "icon.png",
-        "version": "1.9.6",
-        "description": "验证购买并为 mi-vela 应用安全激活",
+        "version": "2.0.0",
+        "description": "集成 Kovela 激活 / 排行榜服务",
         "author": "Komorebi",
         "website": "https://kovela.komoridevs.icu",
         "entry": "kovela_astrobox.wasm",
