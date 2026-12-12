@@ -78,3 +78,4 @@ https://raw.githubusercontent.com/Sakurakilove/kageoto-astrobox-plugin/refs/head
 https://raw.githubusercontent.com/hdhdhdhdh1551/hamidashi-importer-plugin/refs/heads/main/
 https://raw.githubusercontent.com/LiYH2008/miband10pro-ai/refs/heads/main/
 https://raw.githubusercontent.com/OrPudding/NeoMusic-Band-AstroBox-Resource/refs/heads/main/
+https://raw.githubusercontent.com/xie100056/vibmusic-plugin/refs/heads/main/
