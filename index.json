@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T11:46:48.522Z",
+  "generatedAt": "2026-12-12T18:36:14.446Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -599,7 +599,7 @@
       "manifest": {
         "name": "Kovela",
         "icon": "icon.png",
-        "version": "2.0.0",
+        "version": "2.1.0",
         "description": "集成 Kovela 激活 / 排行榜服务",
         "author": "Komorebi",
         "website": "https://kovela.komoridevs.icu",
@@ -3113,6 +3113,31 @@
           "device"
         ],
         "additional_files": []
+      }
+    },
+    {
+      "repo": "https://raw.githubusercontent.com/qihe114514/BandAuth/refs/heads/astrobox-release/",
+      "folder": "dist",
+      "manifest": {
+        "name": "BandAuth 管理器",
+        "icon": "icon.png",
+        "version": "1.0.0",
+        "description": "管理 BandAuth 手环验证码与本地密钥",
+        "author": "其核",
+        "website": "https://abox.run/docs/canopus-dev",
+        "entry": "bandauth_manager.wasm",
+        "wasi_version": 3,
+        "api_level": 4,
+        "permissions": [
+          "device",
+          "canopusconnect.send",
+          "canopusconnect.listen"
+        ],
+        "additional_files": [
+          "Lucide-ISC.md",
+          "ATTRIBUTION.md",
+          "STRATUM-GPL-3.0.txt"
+        ]
       }
     }
   ]
