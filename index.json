@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T18:36:14.446Z",
+  "generatedAt": "2026-12-12T23:43:43.406Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -3076,8 +3076,8 @@
       "manifest": {
         "name": "NeoMusic 同步器",
         "icon": "icon.png",
-        "version": "0.1.1",
-        "description": "将音乐、封面和歌词同步到 NeoMusic",
+        "version": "0.1.2",
+        "description": "将音乐、封面和歌词同步到 NeoMusic 手环版，同时支持 NeoMusic 手表版的登录同步",
         "author": "OrPudding",
         "website": "",
         "entry": "plugin.wasm",
