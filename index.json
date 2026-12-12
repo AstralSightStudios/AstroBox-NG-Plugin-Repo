@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T10:40:30.747Z",
+  "generatedAt": "2026-12-12T05:14:44.017Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -1640,7 +1640,7 @@
       "manifest": {
         "name": "环间课程表同步",
         "icon": "icon.png",
-        "version": "0.1.8",
+        "version": "0.1.9",
         "description": "编辑、导入导出并同步环间课程表模块数据。",
         "author": "IKUN_CXKPRO",
         "website": "",
@@ -3076,7 +3076,7 @@
       "manifest": {
         "name": "NeoMusic 同步器",
         "icon": "icon.png",
-        "version": "0.1.0",
+        "version": "0.1.1",
         "description": "将音乐、封面和歌词同步到 NeoMusic",
         "author": "OrPudding",
         "website": "",
@@ -3087,7 +3087,6 @@
           "device",
           "canopusconnect.send",
           "canopusconnect.listen",
-          "browser",
           "interconnect"
         ],
         "additional_files": [
