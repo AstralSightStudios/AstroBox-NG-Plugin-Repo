@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T04:31:31.480Z",
+  "generatedAt": "2026-12-13T08:16:40.665Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -3146,7 +3146,7 @@
       "manifest": {
         "name": "犹格索托斯的庭院·存档守护同步",
         "icon": "icon.png",
-        "version": "1.0.1",
+        "version": "1.1.0",
         "description": "《犹格索托斯的庭院》穿戴端防崩坏存档同步、CRC32完整性校验、10版本时光机回滚与PC存档互转插件。免责声明：非官方同人配套工具，原IP及素材版权归 Bone Nail（骨钉工作室）所有，与 AstroBox、小米及其他设备厂商无关，严禁商用，权利人如有异议即刻配合下架。",
         "author": "Luckywszl",
         "website": "https://www.luckywszl.top",
@@ -3161,6 +3161,32 @@
           "ui"
         ],
         "additional_files": []
+      }
+    },
+    {
+      "repo": "https://raw.githubusercontent.com/taskschd1145/deltaforce-watch-astrobox-plugin/refs/heads/astrobox-release/",
+      "folder": "dist",
+      "manifest": {
+        "name": "三角洲行动同步器",
+        "icon": "icon.png",
+        "version": "1.0.0",
+        "description": "同步双模式战绩、日志、仓库与设施，支持完整存档导入导出、离线快照及批量出售。",
+        "author": "taskschd1145",
+        "website": "https://github.com/taskschd1145/deltaforce-watch-astrobox-plugin",
+        "entry": "deltaforce-sync.wasm",
+        "wasi_version": 3,
+        "api_level": 4,
+        "permissions": [
+          "device",
+          "thirdpartyapp",
+          "register_interconnect_recv",
+          "interconnect"
+        ],
+        "additional_files": [
+          "LICENSE",
+          "THIRD_PARTY_NOTICES.md",
+          "licenses/AstroBox-Plugin-WIT-MIT.txt"
+        ]
       }
     }
   ]
