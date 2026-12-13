@@ -80,3 +80,4 @@ https://raw.githubusercontent.com/LiYH2008/miband10pro-ai/refs/heads/main/
 https://raw.githubusercontent.com/OrPudding/NeoMusic-Band-AstroBox-Resource/refs/heads/main/
 https://raw.githubusercontent.com/xie100056/vibmusic-plugin/refs/heads/main/
 https://raw.githubusercontent.com/qihe114514/BandAuth/refs/heads/astrobox-release/
+https://raw.githubusercontent.com/luckymolong/yogsothoth-yard-band-plugin/refs/heads/main/
