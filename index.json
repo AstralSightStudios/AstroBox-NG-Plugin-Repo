@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T11:56:48.859Z",
+  "generatedAt": "2026-12-14T03:26:55.552Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -3052,8 +3052,8 @@
       "manifest": {
         "name": "腕上AI伴侣",
         "icon": "icon.png",
-        "version": "1.1.4",
-        "description": "腕上AI 快应用伴侣：在电脑上选择 OpenAI / Responses 端点、Base URL、API Key 与模型，一键推送到小米手环的 AI 聊天应用",
+        "version": "1.1.7",
+        "description": "腕上AI 快应用伴侣：在 AstroBox 与小米手环之间同步端点、Base URL、API Key、模型和系统提示词",
         "author": "LiYH",
         "website": "https://github.com/LiYH2008/miband10pro-ai",
         "entry": "liyh_ai_companion.wasm",
