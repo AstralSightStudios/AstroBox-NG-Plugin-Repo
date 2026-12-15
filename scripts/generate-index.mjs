@@ -72,6 +72,14 @@ function normalizeManifest(raw) {
     return null;
   }
   const manifest = {
+    i18n: raw.i18n && typeof raw.i18n === "object" && !Array.isArray(raw.i18n)
+      ? Object.fromEntries(Object.entries(raw.i18n)
+          .filter(([locale, entry]) => /^[a-z]{2,3}(?:[-_][a-z0-9]{2,8})*$/i.test(locale) && entry && typeof entry === "object")
+          .slice(0, 32).map(([locale, entry]) => [locale, {
+            name: typeof entry.name === "string" ? entry.name.trim().slice(0, 128) : undefined,
+            description: typeof entry.description === "string" ? entry.description.trim().slice(0, 2000) : undefined,
+          }]))
+      : undefined,
     name: typeof raw.name === "string" ? raw.name : "",
     icon: typeof raw.icon === "string" ? raw.icon : "",
     version: typeof raw.version === "string" ? raw.version : "",
