@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T18:35:41.123Z",
+  "generatedAt": "2026-12-16T09:04:00.896Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -3196,8 +3196,8 @@
       "manifest": {
         "name": "SX排行榜",
         "icon": "icon.png",
-        "version": "1.0.7",
-        "description": "无需激活即可查看《一起来倒管》周榜、月榜和总榜。激活后可开启加密同步、设置昵称并查看个人战绩。",
+        "version": "1.0.8",
+        "description": "无需激活即可查看《一起来倒管》和《人从众》周榜、月榜和总榜。激活后可开启加密同步、设置昵称并查看个人战绩。",
         "author": "SXM",
         "website": "https://github.com/SXM081115",
         "entry": "sx_leaderboard.wasm",
