@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T20:19:42.291Z",
+  "generatedAt": "2026-12-18T03:54:32.680Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -3209,6 +3209,28 @@
           "interconnect",
           "register_interconnect_recv",
           "timer"
+        ],
+        "additional_files": []
+      }
+    },
+    {
+      "repo": "https://raw.githubusercontent.com/linote99/mu300band-lite-astrobox/refs/heads/main/",
+      "folder": "dist",
+      "manifest": {
+        "name": "网络面板lite",
+        "icon": "icon.png",
+        "version": "1.0.2",
+        "description": "网络面板lite：把 MU300 状态推到小米手环，支持 OpenWrt(ubus) 与 UFI(2333 ufitools) 两种设备，只接收重启指令",
+        "author": "linote",
+        "website": "https://www.linote.top",
+        "entry": "plugin.wasm",
+        "wasi_version": 3,
+        "api_level": 4,
+        "permissions": [
+          "device",
+          "interconnect",
+          "register_interconnect_recv",
+          "network"
         ],
         "additional_files": []
       }
