@@ -83,3 +83,4 @@ https://raw.githubusercontent.com/qihe114514/BandAuth/refs/heads/astrobox-releas
 https://raw.githubusercontent.com/luckymolong/yogsothoth-yard-band-plugin/refs/heads/main/
 https://raw.githubusercontent.com/taskschd1145/deltaforce-watch-astrobox-plugin/refs/heads/astrobox-release/
 https://raw.githubusercontent.com/SXM081115/SXLeaderboard_AstroBoxPlugin-release/refs/heads/main/
+https://raw.githubusercontent.com/linote99/mu300band-lite-astrobox/refs/heads/main/
