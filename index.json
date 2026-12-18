@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T15:11:33.666Z",
+  "generatedAt": "2026-12-18T20:20:23.442Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -3217,10 +3217,10 @@
       "repo": "https://raw.githubusercontent.com/linote99/mu300band-lite-astrobox/refs/heads/main/",
       "folder": "dist",
       "manifest": {
-        "name": "网络面板lite",
+        "name": "网络面板",
         "icon": "icon.png",
-        "version": "1.0.2",
-        "description": "网络面板lite：把 MU300 状态推到小米手环，支持 OpenWrt(ubus) 与 UFI(2333 ufitools) 两种设备，只接收重启指令",
+        "version": "1.7.16",
+        "description": "网络面板：把 MU300 状态推到小米手环/手表，支持 OpenWrt(ubus) 与 UFI(2333 ufitools) 两种设备，看板与重启免费，完整控制功能爱发电解锁",
         "author": "linote",
         "website": "https://www.linote.top",
         "entry": "plugin.wasm",
@@ -3230,7 +3230,9 @@
           "device",
           "interconnect",
           "register_interconnect_recv",
-          "network"
+          "network",
+          "account.profile",
+          "dialog"
         ],
         "additional_files": []
       }
@@ -3241,7 +3243,7 @@
       "manifest": {
         "name": "腕问",
         "icon": "icon.png",
-        "version": "0.9.0",
+        "version": "0.9.1",
         "description": "腕问的手机端：填 Key、看对话、在手机上接着问。支持 DeepSeek、通义、Kimi、智谱，或 OpenAI / Anthropic / Gemini 格式的接口。",
         "author": "Wildchiken",
         "website": "https://github.com/Wildchiken/WristAsk-AstroBox-Plugin",
