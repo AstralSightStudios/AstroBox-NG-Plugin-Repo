@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T03:52:10.862Z",
+  "generatedAt": "2026-12-20T07:29:04.748Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -627,7 +627,7 @@
       "manifest": {
         "name": "Corona CRPack Builder",
         "icon": "icon.png",
-        "version": "1.0.10",
+        "version": "1.1.0",
         "description": "从手环固件资源树创建 Corona CRPack v1 主题包",
         "author": "lesetong",
         "website": "https://leseto.ng",
@@ -3219,7 +3219,7 @@
       "manifest": {
         "name": "网络面板",
         "icon": "icon.png",
-        "version": "1.7.16",
+        "version": "1.7.22",
         "description": "网络面板：把 MU300 状态推到小米手环/手表，支持 OpenWrt(ubus) 与 UFI(2333 ufitools) 两种设备，看板与重启免费，完整控制功能爱发电解锁",
         "author": "linote",
         "website": "https://www.linote.top",
@@ -3256,6 +3256,32 @@
           "interconnect",
           "register_interconnect_recv",
           "thirdpartyapp",
+          "clipboard.write"
+        ],
+        "additional_files": []
+      }
+    },
+    {
+      "repo": "https://raw.githubusercontent.com/pcai7296/wrist-scale-astrobox-plugin/refs/heads/main/",
+      "folder": "dist",
+      "manifest": {
+        "name": "腕上量表导入器",
+        "icon": "icon.png",
+        "version": "0.9.23",
+        "description": "AI 生成与编辑量表，浏览中文量表资源，并在手表和插件之间同步",
+        "author": "pcai7296",
+        "website": "https://github.com/pcai7296/wrist-scale-astrobox-plugin",
+        "entry": "wrist_scale_plugin.wasm",
+        "wasi_version": 3,
+        "api_level": 4,
+        "permissions": [
+          "device",
+          "interconnect",
+          "thirdpartyapp",
+          "register_interconnect_recv",
+          "network",
+          "account.profile",
+          "os.device-id",
           "clipboard.write"
         ],
         "additional_files": []
