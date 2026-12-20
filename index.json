@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T07:29:04.748Z",
+  "generatedAt": "2026-12-20T09:56:22.440Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -3267,7 +3267,7 @@
       "manifest": {
         "name": "腕上量表导入器",
         "icon": "icon.png",
-        "version": "0.9.23",
+        "version": "0.9.24",
         "description": "AI 生成与编辑量表，浏览中文量表资源，并在手表和插件之间同步",
         "author": "pcai7296",
         "website": "https://github.com/pcai7296/wrist-scale-astrobox-plugin",
