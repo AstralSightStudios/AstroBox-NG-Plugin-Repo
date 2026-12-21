@@ -86,3 +86,4 @@ https://raw.githubusercontent.com/SXM081115/SXLeaderboard_AstroBoxPlugin-release
 https://raw.githubusercontent.com/linote99/mu300band-lite-astrobox/refs/heads/main/
 https://raw.githubusercontent.com/Wildchiken/WristAsk-AstroBox-Plugin/refs/heads/main/
 https://raw.githubusercontent.com/pcai7296/wrist-scale-astrobox-plugin/refs/heads/main/
+https://raw.githubusercontent.com/SXM081115/StoryView_AstroBoxPlugin-release/refs/heads/main/
