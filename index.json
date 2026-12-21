@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T06:44:04.025Z",
+  "generatedAt": "2026-12-21T09:07:12.913Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -3293,7 +3293,7 @@
       "manifest": {
         "name": "方舟剧情 · 档案终端",
         "icon": "icon.png",
-        "version": "0.3.0",
+        "version": "0.3.1",
         "description": "手动导入任意 StoryView 资源包，按章节浏览、搜索并批量下发到 Vela 阅读器。",
         "author": "SXM",
         "website": "https://github.com/SXM081115/StoryView_AstroBoxPlugin-release",
