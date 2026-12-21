@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T04:16:15.435Z",
+  "generatedAt": "2026-12-21T06:44:04.025Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -980,7 +980,7 @@
       "manifest": {
         "name": "寻日图库同步助手",
         "icon": "icon.png",
-        "version": "1.2.0",
+        "version": "1.2.1",
         "description": "同步照片与漫画到寻日图库，整理漫画原稿、预览阅读效果并管理手环内容。",
         "author": "ycfeller",
         "website": "https://github.com/YcFeller/XunriPic",
@@ -3283,6 +3283,27 @@
           "account.profile",
           "os.device-id",
           "clipboard.write"
+        ],
+        "additional_files": []
+      }
+    },
+    {
+      "repo": "https://raw.githubusercontent.com/SXM081115/StoryView_AstroBoxPlugin-release/refs/heads/main/",
+      "folder": "dist",
+      "manifest": {
+        "name": "方舟剧情 · 档案终端",
+        "icon": "icon.png",
+        "version": "0.3.0",
+        "description": "手动导入任意 StoryView 资源包，按章节浏览、搜索并批量下发到 Vela 阅读器。",
+        "author": "SXM",
+        "website": "https://github.com/SXM081115/StoryView_AstroBoxPlugin-release",
+        "entry": "plugin.wasm",
+        "wasi_version": 3,
+        "api_level": 4,
+        "permissions": [
+          "device",
+          "register_interconnect_recv",
+          "interconnect"
         ],
         "additional_files": []
       }
