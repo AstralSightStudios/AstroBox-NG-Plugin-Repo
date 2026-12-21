@@ -84,3 +84,6 @@ https://raw.githubusercontent.com/luckymolong/yogsothoth-yard-band-plugin/refs/h
 https://raw.githubusercontent.com/taskschd1145/deltaforce-watch-astrobox-plugin/refs/heads/astrobox-release/
 https://raw.githubusercontent.com/SXM081115/SXLeaderboard_AstroBoxPlugin-release/refs/heads/main/
 https://raw.githubusercontent.com/linote99/mu300band-lite-astrobox/refs/heads/main/
+https://raw.githubusercontent.com/Wildchiken/WristAsk-AstroBox-Plugin/refs/heads/main/
+https://raw.githubusercontent.com/pcai7296/wrist-scale-astrobox-plugin/refs/heads/main/
+https://raw.githubusercontent.com/linote99/authenticator-astrobox/refs/heads/main/
