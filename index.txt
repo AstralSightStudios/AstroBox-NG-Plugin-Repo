@@ -89,3 +89,4 @@ https://raw.githubusercontent.com/Wildchiken/WristAsk-AstroBox-Plugin/refs/heads
 https://raw.githubusercontent.com/pcai7296/wrist-scale-astrobox-plugin/refs/heads/main/
 https://raw.githubusercontent.com/SXM081115/StoryView_AstroBoxPlugin-release/refs/heads/main/
 https://raw.githubusercontent.com/33520276q-dotcom/mi-album-astrobox-plugin/refs/heads/main/
+https://raw.githubusercontent.com/LR-C11/SparkBox-AstroBox-Plugin/refs/heads/main/
