@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:18:24.137Z",
+  "generatedAt": "2026-12-22T16:44:16.054Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -3376,6 +3376,27 @@
           "thirdpartyapp",
           "dialog",
           "clipboard"
+        ],
+        "additional_files": []
+      }
+    },
+    {
+      "repo": "https://raw.githubusercontent.com/hz12863/GallerySync-AstroBox-Plugin/refs/heads/main/",
+      "folder": "release",
+      "manifest": {
+        "name": "手环相册同步",
+        "icon": "icon.png",
+        "version": "1.3.5",
+        "description": "把照片按所选清晰度压缩后通过蓝牙发送到小米手环「相册」快应用。支持 JPG/PNG/WebP/HEIC，iPhone 的 HEIC 自动转 JPG（走内嵌缩略图快速转换）并纠正竖拍方向。",
+        "author": "hz12863",
+        "website": "https://github.com/hz12863",
+        "entry": "gallery_sync.wasm",
+        "wasi_version": 2,
+        "api_level": 3,
+        "permissions": [
+          "device",
+          "interconnect",
+          "register_interconnect_recv"
         ],
         "additional_files": []
       }
