@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T18:43:53.988Z",
+  "generatedAt": "2026-12-23T23:58:17.115Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -693,7 +693,7 @@
       "manifest": {
         "name": "BandClass 同步器插件",
         "icon": "icon.png",
-        "version": "1.1.14",
+        "version": "1.1.15",
         "description": "与 小米手环/红米手表快应用 BandClass 联动的插件，快速管理课程数据和设置项。课程表编辑前往：https://bandclass.netlify.app/editor/",
         "author": "qyhOH",
         "website": "https://bandclass.netlify.app/",
