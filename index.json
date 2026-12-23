@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T11:12:49.493Z",
+  "generatedAt": "2026-12-23T15:34:34.419Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -3434,6 +3434,29 @@
           "packs/ev29_2.jpg",
           "packs/ev29_3.jpg"
         ]
+      }
+    },
+    {
+      "repo": "https://raw.githubusercontent.com/Monkey-Dohn/wrist-zhixue/refs/heads/main/",
+      "folder": "plugin/dist",
+      "manifest": {
+        "name": "腕上智学网助手",
+        "icon": "icon.png",
+        "version": "0.3.9",
+        "description": "腕上智学网配套代理插件：在 AstroBox 中直接输入智学网账号密码和图形验证码登录，自动读取学生信息并通过 interconnect 把手环上的学情报告、小题分、答题卡、AI错题本和在线作业同步到腕上智学网快应用",
+        "author": "腕上智学网",
+        "website": "https://github.com/Monkey-Dohn/wrist-zhixue",
+        "entry": "wrist_zhixue_plugin.wasm",
+        "wasi_version": 2,
+        "api_level": 3,
+        "permissions": [
+          "device",
+          "interconnect",
+          "network",
+          "thirdpartyapp",
+          "register_interconnect_recv"
+        ],
+        "additional_files": []
       }
     }
   ]
