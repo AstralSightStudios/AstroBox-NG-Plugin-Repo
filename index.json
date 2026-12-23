@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T00:11:29.740Z",
+  "generatedAt": "2026-12-23T07:20:39.812Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -3399,6 +3399,41 @@
           "register_interconnect_recv"
         ],
         "additional_files": []
+      }
+    },
+    {
+      "repo": "https://raw.githubusercontent.com/hdhdhdhdh1551/shinaiyuri-importer-plugin/refs/heads/main/",
+      "folder": "dist",
+      "manifest": {
+        "name": "真爱百合导入器（无H版）",
+        "icon": "icon.png",
+        "version": "0.1.0",
+        "description": "把真爱百合的无H、无血腥暴力 CG 图片推送到手环基础版",
+        "author": "等我刷个美咕噜",
+        "website": "https://hdhdhdhdh1551.github.io/migulu-games/",
+        "entry": "plugin.wasm",
+        "wasi_version": 3,
+        "api_level": 4,
+        "permissions": [
+          "ui",
+          "device",
+          "register_interconnect_recv",
+          "interconnect",
+          "http-server",
+          "browser",
+          "thirdpartyapp"
+        ],
+        "additional_files": [
+          "packs/index.json",
+          "packs/ev12.jpg",
+          "packs/ev25_1.jpg",
+          "packs/ev25_2.jpg",
+          "packs/ev25_3.jpg",
+          "packs/ev25_4.jpg",
+          "packs/ev29_1.jpg",
+          "packs/ev29_2.jpg",
+          "packs/ev29_3.jpg"
+        ]
       }
     }
   ]
