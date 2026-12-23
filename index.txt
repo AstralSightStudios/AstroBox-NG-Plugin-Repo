@@ -92,3 +92,4 @@ https://raw.githubusercontent.com/33520276q-dotcom/mi-album-astrobox-plugin/refs
 https://raw.githubusercontent.com/LR-C11/SparkBox-AstroBox-Plugin/refs/heads/main/
 https://raw.githubusercontent.com/hz12863/GallerySync-AstroBox-Plugin/refs/heads/main/
 https://raw.githubusercontent.com/hdhdhdhdh1551/shinaiyuri-importer-plugin/refs/heads/main/
+https://raw.githubusercontent.com/Monkey-Dohn/wrist-zhixue/refs/heads/main/
