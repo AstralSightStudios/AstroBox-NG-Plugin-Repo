@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T23:58:17.115Z",
+  "generatedAt": "2026-12-24T04:59:54.611Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -3457,6 +3457,68 @@
           "register_interconnect_recv"
         ],
         "additional_files": []
+      }
+    },
+    {
+      "repo": "https://raw.githubusercontent.com/hdhdhdhdh1551/subahibi-importer-plugin/refs/heads/main/",
+      "folder": "dist",
+      "manifest": {
+        "name": "素晴日导入器（无H版）",
+        "icon": "icon.png",
+        "version": "0.1.0",
+        "description": "把素晴日的无H、无血腥暴力 CG 图片推送到手环基础版",
+        "author": "等我刷个美咕噜",
+        "website": "https://hdhdhdhdh1551.github.io/migulu-games/",
+        "entry": "plugin.wasm",
+        "wasi_version": 3,
+        "api_level": 4,
+        "permissions": [
+          "ui",
+          "device",
+          "register_interconnect_recv",
+          "interconnect",
+          "http-server",
+          "browser",
+          "thirdpartyapp"
+        ],
+        "additional_files": [
+          "packs/index.json",
+          "packs/sp0057a.jpg",
+          "packs/sp0057a3.jpg",
+          "packs/sp0041.jpg",
+          "packs/sp0057b.jpg",
+          "packs/sp0013_window2.jpg",
+          "packs/ev7001.jpg",
+          "packs/sp0024.jpg",
+          "packs/sp0012c.jpg",
+          "packs/sp0046b.jpg",
+          "packs/ev5002e.jpg",
+          "packs/sp0012a.jpg",
+          "packs/ev5002d.jpg",
+          "packs/sp0045.jpg",
+          "packs/sp0012d.jpg",
+          "packs/ev0002b2.jpg",
+          "packs/sp0008g2.jpg",
+          "packs/sp0043.jpg",
+          "packs/sp0097.jpg",
+          "packs/ev0002c.jpg",
+          "packs/sp0008g.jpg",
+          "packs/sp0095b.jpg",
+          "packs/sp0035b.jpg",
+          "packs/ev6011a.jpg",
+          "packs/ev5009b.jpg",
+          "packs/sp0055.jpg",
+          "packs/ev5002b.jpg",
+          "packs/sp0094b.jpg",
+          "packs/sp0077.jpg",
+          "packs/sp0054a.jpg",
+          "packs/ev5003e.jpg",
+          "packs/ev0004.jpg",
+          "packs/sp0012b.jpg",
+          "packs/ev8001c2.jpg",
+          "packs/ev8001d.jpg",
+          "packs/sp0038.jpg"
+        ]
       }
     }
   ]
