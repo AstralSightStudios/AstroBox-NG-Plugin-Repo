@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T05:45:03.980Z",
+  "generatedAt": "2026-12-24T14:23:56.935Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -26,10 +26,10 @@
       "repo": "https://raw.githubusercontent.com/linote99/authenticator-astrobox/refs/heads/main/",
       "folder": "dist",
       "manifest": {
-        "name": "腕上验证器",
+        "name": "腕上保险箱",
         "icon": "icon.png",
-        "version": "1.5.12",
-        "description": "腕上验证器：插件分「账号配置」「完整版功能」「激活」三个页签（未激活时完整版功能置灰）。支持标准 TOTP/HOTP 密钥：手动 Base32 密钥（TOTP/SHA1/6位）、otpauth://totp 与 otpauth://hotp 链接（SHA1/SHA256/SHA512、6/8位）、本应用 JSON 备份；不支持 Steam 令牌、推送/短信验证码、Passkey 及其它应用加密备份。导入确认后插件本地密钥自动删除。免费版限 3 个账号；完整版无限账号 + 应用密码 + 周期设置 + 从手环读取导出密钥（匹配绑定型号才可导出）。",
+        "version": "1.7.2",
+        "description": "腕上保险箱：插件分「验证器」「安全备忘」「设置」「激活」四个页签（未激活时设置与安全备忘置灰）。支持标准 TOTP/HOTP 密钥：手动 Base32 密钥（TOTP/SHA1/6位）、otpauth://totp 与 otpauth://hotp 链接（SHA1/SHA256/SHA512、6/8位）、本应用 JSON 备份；不支持 Steam 令牌、推送/短信验证码、Passkey 及其它应用加密备份。导入确认后插件本地密钥自动删除。免费版限 3 个账号；完整版无限账号 + 应用密码 + 周期设置 + 从手环读取导出密钥（匹配绑定型号才可导出）+ 安全备忘（同步/批量导入/读取/删除/导出，备忘密码保护，匹配绑定型号才可导出）+ 隐藏安全备忘入口（设置页开关，连点手环标题5次本次临时显示）。",
         "author": "linote",
         "website": "https://www.linote.top",
         "entry": "plugin.wasm",
@@ -3442,7 +3442,7 @@
       "manifest": {
         "name": "腕上智学网助手",
         "icon": "icon.png",
-        "version": "0.3.9",
+        "version": "0.3.10",
         "description": "腕上智学网配套代理插件：在 AstroBox 中直接输入智学网账号密码和图形验证码登录，自动读取学生信息并通过 interconnect 把手环上的学情报告、小题分、答题卡、AI错题本和在线作业同步到腕上智学网快应用",
         "author": "腕上智学网",
         "website": "https://github.com/Monkey-Dohn/wrist-zhixue",
