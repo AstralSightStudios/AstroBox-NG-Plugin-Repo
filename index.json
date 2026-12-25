@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T04:52:19.881Z",
+  "generatedAt": "2026-12-25T10:02:10.559Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -28,7 +28,7 @@
       "manifest": {
         "name": "腕上保险箱",
         "icon": "icon.png",
-        "version": "1.7.2",
+        "version": "1.7.3",
         "description": "腕上保险箱：插件分「验证器」「安全备忘」「设置」「激活」四个页签（未激活时设置与安全备忘置灰）。支持标准 TOTP/HOTP 密钥：手动 Base32 密钥（TOTP/SHA1/6位）、otpauth://totp 与 otpauth://hotp 链接（SHA1/SHA256/SHA512、6/8位）、本应用 JSON 备份；不支持 Steam 令牌、推送/短信验证码、Passkey 及其它应用加密备份。导入确认后插件本地密钥自动删除。免费版限 3 个账号；完整版无限账号 + 应用密码 + 周期设置 + 从手环读取导出密钥（匹配绑定型号才可导出）+ 安全备忘（同步/批量导入/读取/删除/导出，备忘密码保护，匹配绑定型号才可导出）+ 隐藏安全备忘入口（设置页开关，连点手环标题5次本次临时显示）。",
         "author": "linote",
         "website": "https://www.linote.top",
@@ -3243,7 +3243,7 @@
       "manifest": {
         "name": "网络面板",
         "icon": "icon.png",
-        "version": "1.7.22",
+        "version": "1.7.25",
         "description": "网络面板：把 MU300 状态推到小米手环/手表，支持 OpenWrt(ubus) 与 UFI(2333 ufitools) 两种设备，看板与重启免费，完整控制功能爱发电解锁",
         "author": "linote",
         "website": "https://www.linote.top",
@@ -3362,8 +3362,8 @@
       "manifest": {
         "name": "SparkBox方寸之间同步器",
         "icon": "icon.png",
-        "version": "1.0.29",
-        "description": "SparkBox（方寸之间）手表/手环互联插件：电子书、便签、课表、打卡、票夹、词卡、资讯与备份同步。",
+        "version": "1.0.31",
+        "description": "SparkBox（方寸之间）手表/手环互联插件：电子书、相册导入、便签、课表、打卡、票夹、词卡、资讯与备份同步。",
         "author": "LRC / TXCN / RubbishZ / 微光",
         "website": "https://github.com/LR-C11/SparkBox",
         "entry": "plugin.wasm",
@@ -3519,6 +3519,27 @@
           "packs/ev8001d.jpg",
           "packs/sp0038.jpg"
         ]
+      }
+    },
+    {
+      "repo": "https://raw.githubusercontent.com/CHEN-EXE/bandpaint_plugin_abox/refs/heads/main/",
+      "folder": "dist",
+      "manifest": {
+        "name": "腕上画板同步助手",
+        "icon": "icon.png",
+        "version": "1.1.4",
+        "description": "腕上画板轨迹渲染导出、图片压缩转PNG与图片管理，通过同步器连接实时接收手环导出数据",
+        "author": "qyhOH",
+        "website": "https://space.bilibili.com/NaOH0",
+        "entry": "plugin.wasm",
+        "wasi_version": 3,
+        "api_level": 4,
+        "permissions": [
+          "device",
+          "interconnect",
+          "register_interconnect_recv"
+        ],
+        "additional_files": []
       }
     }
   ]
