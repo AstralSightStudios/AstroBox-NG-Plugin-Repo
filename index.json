@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T15:29:39.488Z",
+  "generatedAt": "2026-12-25T17:56:03.288Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -1562,7 +1562,7 @@
       "manifest": {
         "name": "取件码面板",
         "icon": "icon.png",
-        "version": "4.5.0",
+        "version": "4.5.1",
         "description": "此插件方便为取件码 Pro 提供快递平台凭证的传输。",
         "author": "BK",
         "website": "https://qjm.bksystem.xyz",
@@ -3442,8 +3442,8 @@
       "manifest": {
         "name": "腕上智学网助手",
         "icon": "icon.png",
-        "version": "0.3.10",
-        "description": "腕上智学网配套代理插件：在 AstroBox 中直接输入智学网账号密码和图形验证码登录，自动读取学生信息并通过 interconnect 把手环上的学情报告、小题分、答题卡、AI错题本和在线作业同步到腕上智学网快应用",
+        "version": "0.3.19",
+        "description": "腕上智学网配套代理插件：在 AstroBox 中直接输入智学网账号密码和图形验证码登录，自动读取学生信息并通过 interconnect 把手环上的学情报告、小题分和在线作业同步到腕上智学网快应用",
         "author": "腕上智学网",
         "website": "https://github.com/Monkey-Dohn/wrist-zhixue",
         "entry": "wrist_zhixue_plugin.wasm",
@@ -3538,6 +3538,28 @@
           "device",
           "interconnect",
           "register_interconnect_recv"
+        ],
+        "additional_files": []
+      }
+    },
+    {
+      "repo": "https://raw.githubusercontent.com/ZIserver/astrolink-getter/refs/heads/main/",
+      "folder": "dist",
+      "manifest": {
+        "name": "环间交流配套插件",
+        "icon": "icon.png",
+        "version": "0.1.14",
+        "description": "自动识别手环与固件，获取对应的 AstroLink 安装表盘。",
+        "author": "zixuan",
+        "website": "https://github.com/ZIserver/astrolink-getter",
+        "entry": "plugin.wasm",
+        "wasi_version": 3,
+        "api_level": 4,
+        "permissions": [
+          "device",
+          "watchface",
+          "request",
+          "mass"
         ],
         "additional_files": []
       }
