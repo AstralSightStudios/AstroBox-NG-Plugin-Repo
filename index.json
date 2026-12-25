@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T10:02:10.559Z",
+  "generatedAt": "2026-12-25T15:29:39.488Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -623,7 +623,7 @@
       "manifest": {
         "name": "Kovela",
         "icon": "icon.png",
-        "version": "2.1.1",
+        "version": "2.1.2",
         "description": "集成 Kovela 激活 / 排行榜服务",
         "author": "Komorebi",
         "website": "https://kovela.komoridevs.icu",
@@ -1332,7 +1332,7 @@
       "manifest": {
         "name": "弦电子书同步器（官方）",
         "icon": "icon.png",
-        "version": "V26.7.0",
+        "version": "V26.7.1",
         "description": "连接弦电子书穿戴端，导入、分章并同步书籍。",
         "author": "爅峫",
         "website": "https://vb.luoxe.cn",
@@ -1562,7 +1562,7 @@
       "manifest": {
         "name": "取件码面板",
         "icon": "icon.png",
-        "version": "4.4.2",
+        "version": "4.5.0",
         "description": "此插件方便为取件码 Pro 提供快递平台凭证的传输。",
         "author": "BK",
         "website": "https://qjm.bksystem.xyz",
@@ -3362,8 +3362,8 @@
       "manifest": {
         "name": "SparkBox方寸之间同步器",
         "icon": "icon.png",
-        "version": "1.0.31",
-        "description": "SparkBox（方寸之间）手表/手环互联插件：电子书、相册导入、便签、课表、打卡、票夹、词卡、资讯与备份同步。",
+        "version": "1.0.32",
+        "description": "SparkBox（方寸之间）手表/手环互联插件：电子书、相册导入、离线地图与GPX轨迹、便签、课表、打卡、票夹、词卡、资讯与备份同步。",
         "author": "LRC / TXCN / RubbishZ / 微光",
         "website": "https://github.com/LR-C11/SparkBox",
         "entry": "plugin.wasm",
