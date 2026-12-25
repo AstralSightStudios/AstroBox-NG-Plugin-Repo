@@ -94,3 +94,4 @@ https://raw.githubusercontent.com/hz12863/GallerySync-AstroBox-Plugin/refs/heads
 https://raw.githubusercontent.com/hdhdhdhdh1551/shinaiyuri-importer-plugin/refs/heads/main/
 https://raw.githubusercontent.com/Monkey-Dohn/wrist-zhixue/refs/heads/main/
 https://raw.githubusercontent.com/hdhdhdhdh1551/subahibi-importer-plugin/refs/heads/main/
+https://raw.githubusercontent.com/CHEN-EXE/bandpaint_plugin_abox/refs/heads/main/
