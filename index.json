@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T14:42:29.874Z",
+  "generatedAt": "2026-12-26T19:56:45.893Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -623,7 +623,7 @@
       "manifest": {
         "name": "Kovela",
         "icon": "icon.png",
-        "version": "2.1.2",
+        "version": "2.1.3",
         "description": "集成 Kovela 激活 / 排行榜服务",
         "author": "Komorebi",
         "website": "https://kovela.komoridevs.icu",
@@ -3427,9 +3427,9 @@
       "repo": "https://raw.githubusercontent.com/ZIserver/astrolink-getter/refs/heads/main/",
       "folder": "dist",
       "manifest": {
-        "name": "环聊配套插件",
+        "name": "环聊同步器",
         "icon": "icon.png",
-        "version": "0.1.22",
+        "version": "0.1.23",
         "description": "自动识别手环与固件，获取对应的 AstroLink 安装表盘。",
         "author": "zixuan",
         "website": "https://github.com/ZIserver/astrolink-getter",
