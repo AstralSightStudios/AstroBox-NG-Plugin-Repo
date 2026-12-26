@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T21:08:04.029Z",
+  "generatedAt": "2026-12-26T04:49:26.455Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -3548,7 +3548,7 @@
       "manifest": {
         "name": "环间交流配套插件",
         "icon": "icon.png",
-        "version": "0.1.14",
+        "version": "0.1.21",
         "description": "自动识别手环与固件，获取对应的 AstroLink 安装表盘。",
         "author": "zixuan",
         "website": "https://github.com/ZIserver/astrolink-getter",
@@ -3559,7 +3559,10 @@
           "device",
           "watchface",
           "request",
-          "mass"
+          "mass",
+          "interconnect",
+          "thirdpartyapp",
+          "register_interconnect_recv"
         ],
         "additional_files": []
       }
