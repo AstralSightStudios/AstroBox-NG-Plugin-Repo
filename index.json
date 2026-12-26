@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T04:49:26.455Z",
+  "generatedAt": "2026-12-26T09:59:53.498Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -3565,6 +3565,30 @@
           "register_interconnect_recv"
         ],
         "additional_files": []
+      }
+    },
+    {
+      "repo": "https://raw.githubusercontent.com/SXM081115/StarKeys_AstroBoxPlugin-release/refs/heads/main/",
+      "folder": "dist",
+      "manifest": {
+        "name": "星键 · 曲目导入",
+        "icon": "icon.png",
+        "version": "1.1.0",
+        "description": "在本机将 MP3、WAV 或 FLAC 转为 Opus，生成四轨谱面并发送到星键。",
+        "author": "蜃晞芒",
+        "website": "https://github.com/SXM081115",
+        "entry": "star_keys_import.wasm",
+        "wasi_version": 2,
+        "api_level": 3,
+        "permissions": [
+          "device",
+          "interconnect",
+          "register_interconnect_recv",
+          "timer"
+        ],
+        "additional_files": [
+          "OPUS-LICENSE.txt"
+        ]
       }
     }
   ]
