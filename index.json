@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T10:00:57.377Z",
+  "generatedAt": "2026-12-26T13:12:03.240Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -3589,6 +3589,27 @@
         "additional_files": [
           "OPUS-LICENSE.txt"
         ]
+      }
+    },
+    {
+      "repo": "https://raw.githubusercontent.com/xiatou-starrail/bandkit-helper/refs/heads/main/",
+      "folder": "dist",
+      "manifest": {
+        "name": "BandKit 助手",
+        "icon": "icon.png",
+        "version": "4.3.0",
+        "description": "手环卡包的卡面替换助手：选 .bpack 资源包导入手环，也能一键卸载手环上的资源包。",
+        "author": "XiaTou",
+        "website": "https://github.com/xiatou-starrail/bandkit-helper",
+        "entry": "bandkit_astrobox.wasm",
+        "wasi_version": 3,
+        "api_level": 4,
+        "permissions": [
+          "device",
+          "canopusconnect.send",
+          "canopusconnect.listen"
+        ],
+        "additional_files": []
       }
     }
   ]
