@@ -96,3 +96,4 @@ https://raw.githubusercontent.com/Monkey-Dohn/wrist-zhixue/refs/heads/main/
 https://raw.githubusercontent.com/hdhdhdhdh1551/subahibi-importer-plugin/refs/heads/main/
 https://raw.githubusercontent.com/CHEN-EXE/bandpaint_plugin_abox/refs/heads/main/
 https://raw.githubusercontent.com/ZIserver/astrolink-getter/refs/heads/main/
+https://raw.githubusercontent.com/SXM081115/StarKeys_AstroBoxPlugin-release/refs/heads/main/
