@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T23:27:47.768Z",
+  "generatedAt": "2026-12-27T04:37:09.618Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -1914,8 +1914,8 @@
       "manifest": {
         "name": "甜蜜女友3导入器（无H版）",
         "icon": "icon.png",
-        "version": "0.1.10",
-        "description": "把甜蜜女友3的 CG 图片推送到手环基础版；带云存档：邮箱验证码登录，存档加密备份/恢复。交流反馈 QQ群 590248751，群里有完整版。",
+        "version": "0.1.16",
+        "description": "把甜蜜女友3的 CG 图片推送到手环基础版；带云存档：邮箱验证码登录，存档加密备份/恢复。交流反馈 QQ群 590248751，群里有安卓完整版。云存档与 CGImporter 手机版同账号互通。",
         "author": "等我刷个美咕噜",
         "website": "https://hdhdhdhdh1551.github.io/migulu-games/",
         "entry": "plugin.wasm",
@@ -2612,8 +2612,8 @@
       "manifest": {
         "name": "谜语小丑导入器（无H版）",
         "icon": "icon.png",
-        "version": "0.1.21",
-        "description": "把谜语小丑的 CG 图片推送到手环基础版（液态玻璃界面，防重绘+防连点）；带云存档：邮箱验证码登录，存档加密备份/恢复。交流反馈 QQ群 590248751，群里有完整版。",
+        "version": "0.1.27",
+        "description": "把谜语小丑的 CG 图片推送到手环基础版（液态玻璃界面，防重绘+防连点）；带云存档：邮箱验证码登录，存档加密备份/恢复。交流反馈 QQ群 590248751，群里有安卓完整版。云存档与 CGImporter 手机版同账号互通。",
         "author": "等我刷个美咕噜",
         "website": "https://hdhdhdhdh1551.github.io/migulu-games/",
         "entry": "plugin.wasm",
@@ -2735,8 +2735,8 @@
       "manifest": {
         "name": "常轨脱离导入器（无H版）",
         "icon": "icon.png",
-        "version": "0.1.7",
-        "description": "把常轨脱离Creative的 CG 图片推送到手环基础版 1.0.5；带云存档：邮箱验证码登录，存档加密备份/恢复。交流反馈 QQ群 590248751，群里有完整版。",
+        "version": "0.1.13",
+        "description": "把常轨脱离Creative的 CG 图片推送到手环基础版 1.0.5；带云存档：邮箱验证码登录，存档加密备份/恢复。交流反馈 QQ群 590248751，群里有安卓完整版。云存档与 CGImporter 手机版同账号互通。",
         "author": "等我刷个美咕噜",
         "website": "https://hdhdhdhdh1551.github.io/migulu-games/",
         "entry": "plugin.wasm",
@@ -3284,8 +3284,8 @@
       "manifest": {
         "name": "真爱百合导入器（无H版）",
         "icon": "icon.png",
-        "version": "0.1.6",
-        "description": "把真爱百合的 CG 图片推送到手环基础版；带云存档：邮箱验证码登录，存档加密备份/恢复。交流反馈 QQ群 590248751，群里有完整版。",
+        "version": "0.1.11",
+        "description": "把真爱百合的 CG 图片推送到手环基础版；带云存档：邮箱验证码登录，存档加密备份/恢复。交流反馈 QQ群 590248751，群里有安卓完整版。云存档与 CGImporter 手机版同账号互通。",
         "author": "等我刷个美咕噜",
         "website": "https://hdhdhdhdh1551.github.io/migulu-games/",
         "entry": "plugin.wasm",
@@ -3344,8 +3344,8 @@
       "manifest": {
         "name": "素晴日导入器（无H版）",
         "icon": "icon.png",
-        "version": "0.1.8",
-        "description": "把素晴日的 CG 图片推送到手环基础版；带云存档：邮箱验证码登录，存档加密备份/恢复。交流反馈 QQ群 590248751，群里有完整版。",
+        "version": "0.1.13",
+        "description": "把素晴日的 CG 图片推送到手环基础版；带云存档：邮箱验证码登录，存档加密备份/恢复。交流反馈 QQ群 590248751，群里有安卓完整版。云存档与 CGImporter 手机版同账号互通。",
         "author": "等我刷个美咕噜",
         "website": "https://hdhdhdhdh1551.github.io/migulu-games/",
         "entry": "plugin.wasm",
@@ -3429,7 +3429,7 @@
       "manifest": {
         "name": "环聊同步器",
         "icon": "icon.png",
-        "version": "0.1.23",
+        "version": "0.1.24",
         "description": "自动识别手环与固件，获取对应的 AstroLink 安装表盘。",
         "author": "zixuan",
         "website": "https://github.com/ZIserver/astrolink-getter",
