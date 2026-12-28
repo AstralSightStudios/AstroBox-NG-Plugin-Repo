@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T15:06:40.407Z",
+  "generatedAt": "2026-12-28T16:52:39.228Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -2547,23 +2547,23 @@
       "repo": "https://raw.githubusercontent.com/SXM081115/StarKeys_AstroBoxPlugin-release/refs/heads/main/",
       "folder": "dist",
       "manifest": {
-        "name": "星键 · 曲目导入",
+        "name": "星键同步器",
         "icon": "icon.png",
-        "version": "1.1.0",
-        "description": "在本机将 MP3、WAV 或 FLAC 转为 Opus，生成四轨谱面并发送到星键。",
-        "author": "蜃晞芒",
+        "version": "0.1.0",
+        "description": "从歌曲里识别旋律，生成星键谱面，并通过 Kern 同步到手环",
+        "author": "OrPudding, 蜃晞芒",
         "website": "https://github.com/SXM081115",
         "entry": "star_keys_import.wasm",
-        "wasi_version": 2,
-        "api_level": 3,
+        "wasi_version": 3,
+        "api_level": 4,
         "permissions": [
           "device",
-          "interconnect",
-          "register_interconnect_recv",
-          "timer"
+          "canopusconnect.send",
+          "canopusconnect.listen"
         ],
         "additional_files": [
-          "OPUS-LICENSE.txt"
+          "OPUS-LICENSE.txt",
+          "WIT-LICENSE.txt"
         ]
       }
     },
