@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T18:38:45.338Z",
+  "generatedAt": "2026-12-28T18:43:14.092Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -2561,9 +2561,7 @@
           "canopusconnect.send",
           "canopusconnect.listen"
         ],
-        "additional_files": [
-          "OPUS-LICENSE.txt"
-        ]
+        "additional_files": []
       }
     },
     {
