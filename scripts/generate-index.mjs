@@ -3,6 +3,12 @@ import fs from "node:fs";
 const ROOT_INDEX_TXT = "index.txt";
 const OUTPUT_INDEX_JSON = "index.json";
 
+const FETCH_TIMEOUT_MS = 15000;
+const FETCH_RETRIES = 3;
+const MAX_CONCURRENCY = 6;
+const MAX_FAILURE_RATIO = 0.1;
+const MIN_PLUGINS_RATIO = 0.9;
+
 function normalizeRawRepoBase(repo) {
   const trimmed = String(repo || "").trim();
   if (!trimmed) return "";
@@ -51,16 +57,34 @@ function parseLines(text) {
 }
 
 async function fetchText(url) {
-  const response = await fetch(url, {
-    headers: {
-      "User-Agent": "astrobox-plugin-index-bot",
-      "Accept": "text/plain,application/json;q=0.9,*/*;q=0.8",
-    },
-  });
-  if (!response.ok) {
-    throw new Error(`HTTP ${response.status} for ${url}`);
+  let lastError;
+  for (let attempt = 1; attempt <= FETCH_RETRIES; attempt++) {
+    try {
+      const response = await fetch(url, {
+        headers: {
+          "User-Agent": "astrobox-plugin-index-bot",
+          "Accept": "text/plain,application/json;q=0.9,*/*;q=0.8",
+        },
+        signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
+      });
+      if (response.ok) {
+        return await response.text();
+      }
+      const error = new Error(`HTTP ${response.status} for ${url}`);
+      // 4xx (except 429 rate limit) will not succeed on retry.
+      if (response.status >= 400 && response.status < 500 && response.status !== 429) {
+        error.permanent = true;
+      }
+      throw error;
+    } catch (error) {
+      lastError = error;
+      if (error.permanent || attempt === FETCH_RETRIES) {
+        break;
+      }
+      await new Promise((resolve) => setTimeout(resolve, 500 * 2 ** (attempt - 1)));
+    }
   }
-  return await response.text();
+  throw lastError;
 }
 
 async function fetchJson(url) {
@@ -106,7 +130,7 @@ function normalizeManifest(raw) {
   return manifest.name ? manifest : null;
 }
 
-async function loadRepoEntries(repo) {
+async function loadRepoEntries(repo, stats) {
   const repoRaw = normalizeRawRepoBase(repo);
   if (!repoRaw) return [];
 
@@ -119,15 +143,18 @@ async function loadRepoEntries(repo) {
         await fetchJson(buildFileUrl(repoRaw, folder, "manifest.json")),
       );
       if (!manifest) {
+        stats.failedManifests++;
         console.warn(`[index] invalid manifest in ${repoRaw} :: ${folder}`);
         continue;
       }
+      stats.okManifests++;
       entries.push({
         repo,
         folder,
         manifest,
       });
     } catch (error) {
+      stats.failedManifests++;
       console.warn(
         `[index] failed to load manifest for ${repoRaw} :: ${folder}: ${error.message}`,
       );
@@ -137,21 +164,65 @@ async function loadRepoEntries(repo) {
   return entries;
 }
 
+function readPreviousPluginCount() {
+  try {
+    const previous = JSON.parse(fs.readFileSync(OUTPUT_INDEX_JSON, "utf8"));
+    return Array.isArray(previous.plugins) ? previous.plugins.length : null;
+  } catch {
+    return null;
+  }
+}
+
 async function main() {
   if (!fs.existsSync(ROOT_INDEX_TXT)) {
     throw new Error(`${ROOT_INDEX_TXT} not found`);
   }
 
   const repos = parseLines(fs.readFileSync(ROOT_INDEX_TXT, "utf8"));
-  const plugins = [];
+  const results = new Array(repos.length);
+  const stats = { failedRepos: 0, okManifests: 0, failedManifests: 0 };
+  let next = 0;
 
-  for (const repo of repos) {
-    try {
-      const entries = await loadRepoEntries(repo);
-      plugins.push(...entries);
-    } catch (error) {
-      console.warn(`[index] failed to process repo ${repo}: ${error.message}`);
+  async function worker() {
+    while (next < repos.length) {
+      const index = next++;
+      const repo = repos[index];
+      try {
+        results[index] = await loadRepoEntries(repo, stats);
+      } catch (error) {
+        results[index] = [];
+        stats.failedRepos++;
+        console.warn(`[index] failed to process repo ${repo}: ${error.message}`);
+      }
     }
+  }
+
+  await Promise.all(
+    Array.from({ length: Math.min(MAX_CONCURRENCY, repos.length) }, worker),
+  );
+
+  const plugins = results.flat();
+  const totalManifests = stats.okManifests + stats.failedManifests;
+
+  if (stats.failedRepos / repos.length > MAX_FAILURE_RATIO) {
+    throw new Error(
+      `Too many repos failed (${stats.failedRepos}/${repos.length}); refusing to overwrite ${OUTPUT_INDEX_JSON}`,
+    );
+  }
+  if (totalManifests > 0 && stats.failedManifests / totalManifests > MAX_FAILURE_RATIO) {
+    throw new Error(
+      `Too many manifests failed (${stats.failedManifests}/${totalManifests}); refusing to overwrite ${OUTPUT_INDEX_JSON}`,
+    );
+  }
+  const previousCount = readPreviousPluginCount();
+  if (
+    previousCount !== null &&
+    plugins.length < previousCount * MIN_PLUGINS_RATIO &&
+    process.env.ALLOW_INDEX_SHRINK !== "1"
+  ) {
+    throw new Error(
+      `Plugin count dropped from ${previousCount} to ${plugins.length}; refusing to overwrite ${OUTPUT_INDEX_JSON} (set ALLOW_INDEX_SHRINK=1 to allow intentional removals)`,
+    );
   }
 
   const output = {
