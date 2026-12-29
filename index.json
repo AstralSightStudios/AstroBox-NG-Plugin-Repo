@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T04:27:57.826Z",
+  "generatedAt": "2026-12-29T04:53:52.178Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -2689,6 +2689,40 @@
           "browser"
         ],
         "additional_files": []
+      }
+    },
+    {
+      "repo": "https://raw.githubusercontent.com/XuebaoHachimi/atlas-hub-astrobox-release/refs/heads/main/",
+      "folder": "dist",
+      "manifest": {
+        "name": "AtlasHub",
+        "icon": "icon.png",
+        "version": "2.0.4",
+        "description": "预览并安装小米手环游戏，管理授权和云存档。支持社区「其它」资源安装。部分游戏和扩展内容需付费。",
+        "author": "XuebaoHachimi",
+        "website": "https://atlashub.cn/",
+        "entry": "atlashub.wasm",
+        "wasi_version": 2,
+        "api_level": 4,
+        "permissions": [
+          "device",
+          "request",
+          "register_transport_recv",
+          "register_interconnect_recv",
+          "mass",
+          "watchface",
+          "browser",
+          "os.device-id",
+          "http-server"
+        ],
+        "additional_files": [
+          "licenses/astrobox-wit.txt",
+          "licenses/wasi.txt",
+          "licenses/rust.txt",
+          "licenses/react.txt",
+          "licenses/react-dom.txt",
+          "licenses/scheduler.txt"
+        ]
       }
     }
   ]
