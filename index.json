@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T04:53:52.178Z",
+  "generatedAt": "2026-12-29T12:01:13.466Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -2651,8 +2651,8 @@
       "manifest": {
         "name": "MD 阅读同步器",
         "icon": "icon.png",
-        "version": "1.0",
-        "description": "把 Markdown 文档同步到手表端「MD阅读」(com.mdreader.watch)，适配 Redmi Watch 6 / Vela",
+        "version": "1.0.1",
+        "description": "把 Markdown 文档同步到手表端「MD阅读」(io.github.yoser_s.md_reader)，适配 Redmi Watch 6 / Vela",
         "author": "yosers_",
         "website": "https://github.com/yoser-s/vela-md-reader",
         "entry": "md-reader-syncer.wasm",
