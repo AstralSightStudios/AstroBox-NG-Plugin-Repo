@@ -102,3 +102,4 @@ https://raw.githubusercontent.com/hdhdhdhdh1551/senrenbanka-importer-plugin/refs
 https://raw.githubusercontent.com/MrJiaGe/astrobox-plugin-top-wdtngzs-watchbridge/refs/heads/main/
 https://raw.githubusercontent.com/yoser-s/vela-md-reader-syncer/refs/heads/main/
 https://raw.githubusercontent.com/Wildchiken/WristVideo-Send-AstroBox-Plugin/refs/heads/main/
+https://raw.githubusercontent.com/XuebaoHachimi/atlas-hub-astrobox-release/refs/heads/main/
