@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T22:00:56.936Z",
+  "generatedAt": "2026-12-30T04:24:49.368Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -2723,6 +2723,29 @@
           "licenses/react-dom.txt",
           "licenses/scheduler.txt"
         ]
+      }
+    },
+    {
+      "repo": "https://raw.githubusercontent.com/zdh-d/BandGalleryCrop/refs/heads/main/",
+      "folder": "dist",
+      "manifest": {
+        "name": "BandGalleryCrop",
+        "icon": "icon.png",
+        "version": "5.8.0",
+        "description": "Crop photos to 212x520 and sync to Xiaomi Band 10 gallery",
+        "author": "WorkBuddy",
+        "website": "https://github.com/BandBBS-Vela-Dev",
+        "entry": "plugin.wasm",
+        "wasi_version": 3,
+        "api_level": 4,
+        "permissions": [
+          "http-server",
+          "interconnect",
+          "device",
+          "register_interconnect_recv",
+          "thirdpartyapp"
+        ],
+        "additional_files": []
       }
     }
   ]
