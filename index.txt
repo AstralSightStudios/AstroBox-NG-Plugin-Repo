@@ -104,3 +104,4 @@ https://raw.githubusercontent.com/yoser-s/vela-md-reader-syncer/refs/heads/main/
 https://raw.githubusercontent.com/Wildchiken/WristVideo-Send-AstroBox-Plugin/refs/heads/main/
 https://raw.githubusercontent.com/XuebaoHachimi/atlas-hub-astrobox-release/refs/heads/main/
 https://raw.githubusercontent.com/zdh-d/BandGalleryCrop/refs/heads/main/
+https://raw.githubusercontent.com/345nvb532-arch/cafestella-import-koinah/refs/heads/main/
