@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T21:50:04.795Z",
+  "generatedAt": "2026-12-31T05:14:59.235Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -2697,7 +2697,7 @@
       "manifest": {
         "name": "AtlasHub",
         "icon": "icon.png",
-        "version": "2.0.4",
+        "version": "2.0.5",
         "description": "预览并安装小米手环游戏，管理授权和云存档。支持社区「其它」资源安装。部分游戏和扩展内容需付费。",
         "author": "XuebaoHachimi",
         "website": "https://atlashub.cn/",
