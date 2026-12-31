@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T13:57:10.560Z",
+  "generatedAt": "2026-12-31T16:00:22.696Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -1183,19 +1183,23 @@
       "manifest": {
         "name": "Chaos Connect",
         "icon": "icon.png",
-        "version": "0.3.3",
-        "description": "通过ChaosConnect私有协议管理设备文件，支持窗口传输、CRC校验及实际速度统计。",
+        "version": "1.1.0",
+        "description": "自动跟随 AstroBox 已连接的手环，管理 Cube、设备设置和插件授权。",
         "author": "IKUN_CXKPRO",
         "website": "",
-        "entry": "astrobox_plugin_chaos_connect.wasm",
-        "wasi_version": 3,
-        "api_level": 4,
+        "entry": "backend/main.py",
+        "wasi_version": 0,
+        "api_level": 5,
         "permissions": [
-          "request",
-          "register_transport_recv",
-          "device"
+          "device",
+          "request"
         ],
-        "additional_files": []
+        "additional_files": [
+          "backend/model.py",
+          "backend/cube.py",
+          "backend/wire.py",
+          "ui/index.html"
+        ]
       }
     },
     {
@@ -2533,7 +2537,7 @@
       "manifest": {
         "name": "环聊同步器",
         "icon": "icon.png",
-        "version": "0.2.1",
+        "version": "0.2.2",
         "description": "匹配手环与固件，直接安装 AstroLink .canopus 模块，并上传手环头像。",
         "author": "zixuan",
         "website": "https://github.com/ZIserver/astrolink-getter",
@@ -2709,7 +2713,7 @@
       "manifest": {
         "name": "AtlasHub",
         "icon": "icon.png",
-        "version": "2.0.5",
+        "version": "2.0.6",
         "description": "预览并安装小米手环游戏，管理授权和云存档。支持社区「其它」资源安装。部分游戏和扩展内容需付费。",
         "author": "XuebaoHachimi",
         "website": "https://atlashub.cn/",
