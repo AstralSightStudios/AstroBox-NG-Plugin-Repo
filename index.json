@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T05:14:59.235Z",
+  "generatedAt": "2026-12-31T09:26:38.793Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -670,13 +670,13 @@
       "manifest": {
         "name": "环上方舟配置器",
         "icon": "icon.png",
-        "version": "1.1.5",
-        "description": "环上方舟资源包管理",
+        "version": "1.2.3",
+        "description": "管理环上方舟卡池、干员立绘与档案，支持资源包分享和手环同步。",
         "author": "SXM",
         "website": "https://github.com/SXM081115",
         "entry": "arknightspoor_art_plugin.wasm",
         "wasi_version": 2,
-        "api_level": 3,
+        "api_level": 5,
         "permissions": [
           "network",
           "device",
@@ -686,7 +686,9 @@
           "timer",
           "clipboard.write"
         ],
-        "additional_files": []
+        "additional_files": [
+          "web/index.html"
+        ]
       }
     },
     {
@@ -1362,13 +1364,13 @@
       "manifest": {
         "name": "环上终末地配置器",
         "icon": "icon.png",
-        "version": "1.0.5",
-        "description": "环上终末地（明日方舟：终末地）资源包管理：默认资源包 + 实时抓取 + 下发",
+        "version": "1.1.0",
+        "description": "管理环上终末地卡池、干员立绘与档案，支持资源包分享和手环同步。",
         "author": "SXM",
         "website": "https://github.com/SXM081115",
         "entry": "arkzmdgacher_art_plugin.wasm",
         "wasi_version": 2,
-        "api_level": 3,
+        "api_level": 5,
         "permissions": [
           "network",
           "device",
@@ -1378,7 +1380,10 @@
           "timer",
           "clipboard.write"
         ],
-        "additional_files": []
+        "additional_files": [
+          "assets/fonts/OFL.txt",
+          "web/index.html"
+        ]
       }
     },
     {
