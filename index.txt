@@ -106,3 +106,4 @@ https://raw.githubusercontent.com/XuebaoHachimi/atlas-hub-astrobox-release/refs/
 https://raw.githubusercontent.com/zdh-d/BandGalleryCrop/refs/heads/main/
 https://raw.githubusercontent.com/345nvb532-arch/cafestella-import-koinah/refs/heads/main/
 https://raw.githubusercontent.com/Sakurakilove/dawn-astrobox-plugin/refs/heads/main/
+https://raw.githubusercontent.com/KernGameStudio/KernCreatorCenter_AstroBoxPlugin-release/refs/heads/main/
