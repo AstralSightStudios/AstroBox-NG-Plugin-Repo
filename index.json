@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T15:46:28.912Z",
+  "generatedAt": "2027-01-01T17:01:36.250Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -2837,7 +2837,7 @@
       "manifest": {
         "name": "Kern创作者中心",
         "icon": "icon.svg",
-        "version": "1.6.1",
+        "version": "1.6.3",
         "description": "申请付费 Kern 快应用授权，提交作品审核和月度赞助申报。",
         "author": "KernGameStudio",
         "website": "https://github.com/KernGameStudio/KernCreatorCenter_AstroBoxPlugin-release",
