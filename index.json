@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T17:05:55.066Z",
+  "generatedAt": "2027-01-01T21:58:43.209Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -571,7 +571,7 @@
       "manifest": {
         "name": "甜蜜女友2导入器",
         "icon": "icon.png",
-        "version": "5.0.1",
+        "version": "5.1.1",
         "description": "内置《甜蜜女友2》三条个人线和补充剧情，可直接同步到手环或手表，管理存档、阅读统计与云存档。",
         "author": "其核",
         "website": "https://miband.qihe0507.top/",
@@ -584,6 +584,7 @@
           "register_interconnect_recv",
           "thirdpartyapp",
           "account.profile",
+          "browser",
           "network",
           "clipboard.read",
           "clipboard.write"
@@ -1704,7 +1705,7 @@
       "manifest": {
         "name": "星光咖啡馆导入器",
         "icon": "icon.png",
-        "version": "5.0.0",
+        "version": "5.1.1",
         "description": "同步《星光咖啡馆与死神之蝶》补全资源包，并管理存档、云同步与阅读统计（API Level 5）",
         "author": "其核",
         "website": "https://miband.qihe0507.top/",
@@ -1717,6 +1718,7 @@
           "register_interconnect_recv",
           "thirdpartyapp",
           "account.profile",
+          "browser",
           "network",
           "clipboard.read",
           "clipboard.write"
