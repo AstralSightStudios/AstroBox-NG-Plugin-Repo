@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T14:15:55.883Z",
+  "generatedAt": "2027-01-01T15:46:28.912Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -571,8 +571,8 @@
       "manifest": {
         "name": "甜蜜女友2导入器",
         "icon": "icon.png",
-        "version": "5.0.0",
-        "description": "导入《甜蜜女友2》章节 ZIP，同步到手环或手表，管理存档、阅读统计与云存档。",
+        "version": "5.0.1",
+        "description": "内置《甜蜜女友2》三条个人线和补充剧情，可直接同步到手环或手表，管理存档、阅读统计与云存档。",
         "author": "其核",
         "website": "https://miband.qihe0507.top/",
         "entry": "amakano2_import.wasm",
@@ -590,6 +590,7 @@
         ],
         "additional_files": [
           "packs/cloud-config.json",
+          "packs/story-library.zip",
           "web/index.html"
         ]
       }
@@ -2365,7 +2366,7 @@
       "manifest": {
         "name": "环聊同步器",
         "icon": "icon.png",
-        "version": "0.2.7",
+        "version": "0.2.9",
         "description": "匹配手环与固件，直接安装 AstroLink .canopus 模块，并上传手环头像。",
         "author": "zixuan",
         "website": "https://github.com/ZIserver/astrolink-getter",
@@ -2847,6 +2848,30 @@
         "additional_files": [
           "WIT-LICENSE.txt",
           "web/index.html"
+        ]
+      }
+    },
+    {
+      "repo": "https://raw.githubusercontent.com/tediandeguandian/lx-music-astrobox-plugin/refs/heads/main/",
+      "folder": "dist",
+      "manifest": {
+        "name": "LX Music 伴侣",
+        "icon": "icon.png",
+        "version": "0.0.6",
+        "description": "让手表上的 LX Music 伴侣也能在线搜歌、播放音乐和下载歌曲，支持酷我音乐、网易云音乐、酷狗音乐、QQ音乐、咪咕音乐等来源",
+        "author": "tddgd",
+        "website": "https://shuwang.dpdns.org",
+        "entry": "plugin.wasm",
+        "wasi_version": 2,
+        "api_level": 5,
+        "permissions": [
+          "device",
+          "register_interconnect_recv",
+          "interconnect",
+          "socket.tcp"
+        ],
+        "additional_files": [
+          "web/panel.html"
         ]
       }
     }
