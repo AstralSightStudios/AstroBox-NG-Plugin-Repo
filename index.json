@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T01:13:03.174Z",
+  "generatedAt": "2027-01-01T04:10:56.336Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -1345,7 +1345,7 @@
       "manifest": {
         "name": "弦电子书同步器（官方）",
         "icon": "icon.png",
-        "version": "V26.7.1",
+        "version": "V27.1.1",
         "description": "连接弦电子书穿戴端，导入、分章并同步书籍。",
         "author": "爅峫",
         "website": "https://vb.luoxe.cn",
@@ -2797,6 +2797,32 @@
           "web/fonts/Semibold/MiSans-Semibold.f2f13d527e839b10.54.woff2",
           "web/fonts/Semibold/MiSans-Semibold.f43db4799c317587.51.woff2",
           "web/fonts/Semibold/MiSans-Semibold.min.css"
+        ]
+      }
+    },
+    {
+      "repo": "https://raw.githubusercontent.com/Sakurakilove/dawn-astrobox-plugin/refs/heads/main/",
+      "folder": "dist",
+      "manifest": {
+        "name": "晨音同步器",
+        "icon": "icon.png",
+        "version": "0.2.8",
+        "description": "网易云扫码登录、搜索、歌单、授权下载与本地 MP3 整曲传输。",
+        "author": "Sakurakilove",
+        "website": "",
+        "entry": "plugin.wasm",
+        "wasi_version": 2,
+        "api_level": 5,
+        "permissions": [
+          "device",
+          "canopusconnect.send",
+          "canopusconnect.listen"
+        ],
+        "additional_files": [
+          "wit-license.txt",
+          "LICENSE-MIT",
+          "LICENSE-APACHE",
+          "index.html"
         ]
       }
     }
