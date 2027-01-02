@@ -108,3 +108,4 @@ https://raw.githubusercontent.com/345nvb532-arch/cafestella-import-koinah/refs/h
 https://raw.githubusercontent.com/Sakurakilove/dawn-astrobox-plugin/refs/heads/main/
 https://raw.githubusercontent.com/KernGameStudio/KernCreatorCenter_AstroBoxPlugin-release/refs/heads/main/
 https://raw.githubusercontent.com/tediandeguandian/lx-music-astrobox-plugin/refs/heads/main/
+https://raw.githubusercontent.com/jiazegao/BandTune/refs/heads/plugin-store/
