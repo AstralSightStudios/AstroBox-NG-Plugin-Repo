@@ -96,6 +96,10 @@ function normalizeManifest(raw) {
     return null;
   }
   const manifest = {
+    id: typeof raw.id === "string" && raw.id.length <= 128 &&
+        /^[a-zA-Z0-9_-]+(?:\.[a-zA-Z0-9_-]+)*$/.test(raw.id)
+      ? raw.id
+      : undefined,
     i18n: raw.i18n && typeof raw.i18n === "object" && !Array.isArray(raw.i18n)
       ? Object.fromEntries(Object.entries(raw.i18n)
           .filter(([locale, entry]) => /^[a-z]{2,3}(?:[-_][a-z0-9]{2,8})*$/i.test(locale) && entry && typeof entry === "object")
