@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T06:42:02.222Z",
+  "generatedAt": "2027-01-02T12:55:31.609Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -627,7 +627,7 @@
         "id": "icu.komoridevs.kovela",
         "name": "Kovela",
         "icon": "icon.png",
-        "version": "2.3.0",
+        "version": "2.3.1",
         "description": "Kovela 应用激活与游戏排行榜",
         "author": "Komorebi",
         "website": "https://kovela.komoridevs.icu",
@@ -1936,22 +1936,23 @@
       "manifest": {
         "name": "腕上AI伴侣",
         "icon": "icon.png",
-        "version": "1.1.7",
+        "version": "1.1.8",
         "description": "腕上AI 快应用伴侣：在 AstroBox 与小米手环之间同步端点、Base URL、API Key、模型和系统提示词",
         "author": "LiYH",
         "website": "https://github.com/LiYH2008/miband10pro-ai",
         "entry": "liyh_ai_companion.wasm",
-        "wasi_version": 3,
-        "api_level": 4,
+        "wasi_version": 2,
+        "api_level": 5,
         "permissions": [
           "interconnect",
           "device",
-          "ui",
           "thirdpartyapp",
           "register_interconnect_recv",
           "clipboard"
         ],
-        "additional_files": []
+        "additional_files": [
+          "index.html"
+        ]
       }
     },
     {
@@ -2405,19 +2406,23 @@
         "id": "com.sxm.kern.starkeys.import",
         "name": "星键同步器",
         "icon": "icon.png",
-        "version": "0.1.0",
+        "version": "0.2.0",
         "description": "从歌曲里识别旋律，生成星键谱面，并通过 Kern 同步到手环",
         "author": "OrPudding, 蜃晞芒",
         "website": "https://github.com/SXM081115",
         "entry": "star_keys_import.wasm",
         "wasi_version": 3,
-        "api_level": 4,
+        "api_level": 5,
         "permissions": [
           "device",
           "canopusconnect.send",
           "canopusconnect.listen"
         ],
-        "additional_files": []
+        "additional_files": [
+          "OPUS-LICENSE.txt",
+          "WIT-LICENSE.txt",
+          "web/index.html"
+        ]
       }
     },
     {
@@ -2617,7 +2622,7 @@
       "manifest": {
         "name": "星光咖啡馆导入器（KoiNah二改）",
         "icon": "icon.png",
-        "version": "1.1.14",
+        "version": "1.1.15",
         "description": "向小米手环 9 Pro《星光咖啡馆与死神之蝶》（cn.koinah.cafestella）按线路推送补全资源包（公共包+五条线路，可一键排队），并管理本地存档。公益开源，原作者其核，KoiNah 二改（API Level 4；奶油咖啡馆 UI，与主游戏区分）",
         "author": "其核（原作者）·KoiNah（二改）",
         "website": "",
