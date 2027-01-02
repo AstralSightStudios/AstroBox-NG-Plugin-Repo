@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T16:42:04.924Z",
+  "generatedAt": "2027-01-02T19:19:23.502Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -571,7 +571,7 @@
       "manifest": {
         "name": "甜蜜女友2导入器",
         "icon": "icon.png",
-        "version": "5.1.3",
+        "version": "5.1.4",
         "description": "内置《甜蜜女友2》三条个人线和补充剧情，可直接同步到手环或手表，管理存档、阅读统计与云存档。",
         "author": "其核",
         "website": "https://miband.qihe0507.top/",
@@ -584,7 +584,6 @@
           "register_interconnect_recv",
           "thirdpartyapp",
           "account.profile",
-          "browser",
           "network",
           "clipboard.read",
           "clipboard.write"
@@ -1710,7 +1709,7 @@
         "id": "cn.qihe.cafestella.import",
         "name": "星光咖啡馆导入器",
         "icon": "icon.png",
-        "version": "5.1.3",
+        "version": "5.1.6",
         "description": "同步《星光咖啡馆与死神之蝶》补全资源包，并管理存档、云同步与阅读统计（API Level 5）",
         "author": "其核",
         "website": "https://miband.qihe0507.top/",
@@ -1723,7 +1722,6 @@
           "register_interconnect_recv",
           "thirdpartyapp",
           "account.profile",
-          "browser",
           "network",
           "clipboard.read",
           "clipboard.write"
@@ -2899,8 +2897,8 @@
       "manifest": {
         "name": "BandTune 随环听",
         "icon": "icon.png",
-        "version": "1.1.0",
-        "description": "Sends MP3 files from AstroBox to BandTune, the music player on the Xiaomi Band 10 NFC, deletes songs there, and sets its playlists, sound and headphones. 把 MP3 从 AstroBox 直接发送到手环 10 NFC 上的音乐播放器“随环听”，也可以批量删除歌曲、管理歌单、调整音频设置和连接耳机。",
+        "version": "1.2.0",
+        "description": "Sends songs from AstroBox to BandTune, the music player on the Xiaomi Band 10 (with or without NFC), 10 Pro and 9 Pro. Supports more audio and video formats: they become MP3 on your device. Also deletes songs, and sets playlists, sound and headphones. 把歌曲从 AstroBox 直接发送到手环 10（包括 NFC 版）、10 Pro 和 9 Pro 上的音乐播放器“随环听”。支持更多音频和视频格式，可在本机转换为 MP3。也可以批量删除歌曲、管理歌单、调整音频设置和连接耳机。",
         "author": "Hanjian",
         "website": "https://github.com/jiazegao/BandTune",
         "entry": "bandtune_plugin.wasm",
@@ -2909,7 +2907,9 @@
         "permissions": [
           "canopusconnect.send",
           "canopusconnect.listen",
-          "device"
+          "device",
+          "http-server",
+          "browser"
         ],
         "additional_files": []
       }
@@ -2988,6 +2988,34 @@
           "clipboard.read"
         ],
         "additional_files": []
+      }
+    },
+    {
+      "repo": "https://raw.githubusercontent.com/qihe114514/astrobox-resource-cn-qihe-miside/refs/heads/astrobox-release/",
+      "folder": "dist",
+      "manifest": {
+        "id": "cn.qihe.miside.sync",
+        "name": "米塔助手",
+        "icon": "icon.png",
+        "version": "1.1.2",
+        "description": "读取《米塔》手环版 0.7.21 的进度、游玩时长和成就。与甜蜜女友 2、星光咖啡馆共用账号。米塔云同步需服务端开通。",
+        "author": "其核",
+        "website": "https://miband.qihe0507.top/",
+        "entry": "miside_sync.wasm",
+        "wasi_version": 2,
+        "api_level": 5,
+        "permissions": [
+          "device",
+          "interconnect",
+          "register_interconnect_recv",
+          "thirdpartyapp",
+          "account.profile",
+          "network",
+          "clipboard.write"
+        ],
+        "additional_files": [
+          "panel.html"
+        ]
       }
     }
   ]
