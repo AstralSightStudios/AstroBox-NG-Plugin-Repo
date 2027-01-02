@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T16:41:29.559Z",
+  "generatedAt": "2027-01-02T16:42:04.924Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -2964,6 +2964,30 @@
           "THIRD_PARTY_NOTICES.md",
           "ui/index.html"
         ]
+      }
+    },
+    {
+      "repo": "https://raw.githubusercontent.com/O-O1112/astrobox-plugin-pocketeye/refs/heads/main/",
+      "folder": "dist",
+      "manifest": {
+        "name": "腕间萌AI桥接",
+        "icon": "icon.png",
+        "version": "1.5.1",
+        "description": "跨平台（PC / Android / iOS）非官方 xiaozhi.me 桥接插件：免填 API Key，自动将手环对话转发至云端并分段回传字幕与情绪",
+        "author": "O-O1112",
+        "website": "https://github.com/O-O1112/astrobox-plugin-pocketeye",
+        "entry": "pocketeye_xiaozhi.wasm",
+        "wasi_version": 2,
+        "api_level": 3,
+        "permissions": [
+          "device",
+          "interconnect",
+          "network",
+          "thirdpartyapp",
+          "register_interconnect_recv",
+          "clipboard.read"
+        ],
+        "additional_files": []
       }
     }
   ]
