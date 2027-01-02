@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T21:58:43.209Z",
+  "generatedAt": "2027-01-02T02:15:04.060Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -2857,7 +2857,7 @@
       "repo": "https://raw.githubusercontent.com/tediandeguandian/lx-music-astrobox-plugin/refs/heads/main/",
       "folder": "dist",
       "manifest": {
-        "name": "LX Music 伴侣",
+        "name": "洛雪音乐伴侣",
         "icon": "icon.png",
         "version": "0.0.6",
         "description": "让手表上的 LX Music 伴侣也能在线搜歌、播放音乐和下载歌曲，支持酷我音乐、网易云音乐、酷狗音乐、QQ音乐、咪咕音乐等来源",
@@ -2872,9 +2872,28 @@
           "interconnect",
           "socket.tcp"
         ],
-        "additional_files": [
-          "web/panel.html"
-        ]
+        "additional_files": []
+      }
+    },
+    {
+      "repo": "https://raw.githubusercontent.com/jiazegao/BandTune/refs/heads/plugin-store/",
+      "folder": "BandTune",
+      "manifest": {
+        "name": "BandTune 随环听",
+        "icon": "icon.png",
+        "version": "1.1.0",
+        "description": "Sends MP3 files from AstroBox to BandTune, the music player on the Xiaomi Band 10 NFC, deletes songs there, and sets its playlists, sound and headphones. 把 MP3 从 AstroBox 直接发送到手环 10 NFC 上的音乐播放器“随环听”，也可以批量删除歌曲、管理歌单、调整音频设置和连接耳机。",
+        "author": "jiazegao",
+        "website": "https://github.com/jiazegao/BandTune",
+        "entry": "bandtune_plugin.wasm",
+        "wasi_version": 3,
+        "api_level": 4,
+        "permissions": [
+          "canopusconnect.send",
+          "canopusconnect.listen",
+          "device"
+        ],
+        "additional_files": []
       }
     }
   ]
