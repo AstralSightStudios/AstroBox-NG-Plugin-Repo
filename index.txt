@@ -112,3 +112,4 @@ https://raw.githubusercontent.com/jiazegao/BandTune/refs/heads/plugin-store/
 https://raw.githubusercontent.com/JioCNMoon/doomfw-sync-astrobox/refs/heads/main/
 https://raw.githubusercontent.com/zuotian0702/astrobox-ywzf-bridge/refs/heads/main/
 https://raw.githubusercontent.com/O-O1112/astrobox-plugin-pocketeye/refs/heads/main/
+https://raw.githubusercontent.com/qihe114514/astrobox-resource-cn-qihe-miside/refs/heads/astrobox-release/
