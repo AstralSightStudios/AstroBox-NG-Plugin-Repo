@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T19:19:23.502Z",
+  "generatedAt": "2027-01-02T19:28:13.185Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -1709,7 +1709,7 @@
         "id": "cn.qihe.cafestella.import",
         "name": "星光咖啡馆导入器",
         "icon": "icon.png",
-        "version": "5.1.6",
+        "version": "5.1.7",
         "description": "同步《星光咖啡馆与死神之蝶》补全资源包，并管理存档、云同步与阅读统计（API Level 5）",
         "author": "其核",
         "website": "https://miband.qihe0507.top/",
