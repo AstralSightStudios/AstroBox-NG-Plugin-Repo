@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T03:46:54.870Z",
+  "generatedAt": "2027-01-02T04:09:43.980Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -624,6 +624,7 @@
       "repo": "https://raw.githubusercontent.com/KomoriDev/kovela/refs/heads/main/",
       "folder": "plugins/astrobox/dist/kovela",
       "manifest": {
+        "id": "icu.komoridevs.kovela",
         "name": "Kovela",
         "icon": "icon.png",
         "version": "2.3.0",
@@ -673,6 +674,7 @@
       "repo": "https://raw.githubusercontent.com/SXM081115/BandArk_AstroBoxPlugin-release/refs/heads/main/",
       "folder": "dist",
       "manifest": {
+        "id": "io.github.sxm081115.arknightspoor-art-plugin",
         "name": "环上方舟配置器",
         "icon": "icon.png",
         "version": "1.2.3",
@@ -1183,6 +1185,7 @@
       "repo": "https://raw.githubusercontent.com/qxdho/chaos-astrobox-plugin/refs/heads/main/",
       "folder": "dist",
       "manifest": {
+        "id": "org.chaosmodule.connect",
         "name": "Chaos Connect",
         "icon": "icon.png",
         "version": "1.1.0",
@@ -1372,6 +1375,7 @@
       "repo": "https://raw.githubusercontent.com/SXM081115/ArkZMDGacher_AstroBoxPlugin-release/refs/heads/main/",
       "folder": "dist",
       "manifest": {
+        "id": "io.github.sxm081115.arkzmdgacher-art-plugin",
         "name": "环上终末地配置器",
         "icon": "icon.png",
         "version": "1.1.0",
@@ -1703,6 +1707,7 @@
       "repo": "https://raw.githubusercontent.com/qihe114514/cafestella-import/refs/heads/main/",
       "folder": "dist",
       "manifest": {
+        "id": "cn.qihe.cafestella.import",
         "name": "星光咖啡馆导入器",
         "icon": "icon.png",
         "version": "5.1.1",
@@ -2075,6 +2080,7 @@
       "repo": "https://raw.githubusercontent.com/SXM081115/SXLeaderboard_AstroBoxPlugin-release/refs/heads/main/",
       "folder": "dist",
       "manifest": {
+        "id": "io.github.sxm081115.sx-leaderboard",
         "name": "SX排行榜",
         "icon": "icon.png",
         "version": "1.1.0",
@@ -2172,6 +2178,7 @@
       "repo": "https://raw.githubusercontent.com/SXM081115/StoryView_AstroBoxPlugin-release/refs/heads/main/",
       "folder": "dist",
       "manifest": {
+        "id": "com.sxm.arknights.storyview.sync",
         "name": "方舟剧情 · 档案终端",
         "icon": "icon.png",
         "version": "0.3.1",
@@ -2217,6 +2224,7 @@
       "repo": "https://raw.githubusercontent.com/LR-C11/SparkBox-AstroBox-Plugin/refs/heads/main/",
       "folder": "dist",
       "manifest": {
+        "id": "com.lrc.sparkbox.companion",
         "name": "SparkBox方寸之间同步器",
         "icon": "icon.png",
         "version": "1.0.32",
@@ -2394,6 +2402,7 @@
       "repo": "https://raw.githubusercontent.com/SXM081115/StarKeys_AstroBoxPlugin-release/refs/heads/main/",
       "folder": "dist",
       "manifest": {
+        "id": "com.sxm.kern.starkeys.import",
         "name": "星键同步器",
         "icon": "icon.png",
         "version": "0.1.0",
@@ -2415,6 +2424,7 @@
       "repo": "https://raw.githubusercontent.com/xiatou-starrail/bandkit-helper/refs/heads/main/",
       "folder": "dist",
       "manifest": {
+        "id": "org.bandkit.helper",
         "name": "BandKit 助手",
         "icon": "icon.png",
         "version": "4.3.0",
@@ -2469,6 +2479,7 @@
       "repo": "https://raw.githubusercontent.com/MrJiaGe/astrobox-plugin-top-wdtngzs-watchbridge/refs/heads/main/",
       "folder": "dist",
       "manifest": {
+        "id": "top.wdtngzs.watchbridge",
         "name": "WatchBridge",
         "icon": "logo.png",
         "version": "0.2.1",
@@ -2542,6 +2553,7 @@
       "repo": "https://raw.githubusercontent.com/XuebaoHachimi/atlas-hub-astrobox-release/refs/heads/main/",
       "folder": "dist",
       "manifest": {
+        "id": "com.hachimi.atlas.hub.astrobox",
         "name": "AtlasHub",
         "icon": "assets/icon.png",
         "version": "2.0.6",
@@ -2837,6 +2849,7 @@
       "repo": "https://raw.githubusercontent.com/KernGameStudio/KernCreatorCenter_AstroBoxPlugin-release/refs/heads/main/",
       "folder": "dist",
       "manifest": {
+        "id": "studio.kerngame.sponsor.creator",
         "name": "Kern创作者中心",
         "icon": "icon.svg",
         "version": "1.6.4",
