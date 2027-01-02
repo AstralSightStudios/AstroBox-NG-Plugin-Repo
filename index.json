@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T06:05:57.480Z",
+  "generatedAt": "2027-01-02T06:42:02.222Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -2907,6 +2907,31 @@
           "device"
         ],
         "additional_files": []
+      }
+    },
+    {
+      "repo": "https://raw.githubusercontent.com/JioCNMoon/doomfw-sync-astrobox/refs/heads/main/",
+      "folder": "dist",
+      "manifest": {
+        "id": "org.jiuyue.doomfw-sync",
+        "name": "DoomSync",
+        "icon": "icon.png",
+        "version": "0.3.4",
+        "description": "DOOM 同步器：把未压缩的 engine.elf 与自备 .wad 经 CanopusConnect 传到手环 doomfw 框架模块（/data/doom/）。",
+        "author": "玖月",
+        "website": "",
+        "entry": "backend/doom_sync.wasm",
+        "wasi_version": 2,
+        "api_level": 5,
+        "permissions": [
+          "device",
+          "canopusconnect.listen",
+          "canopusconnect.send"
+        ],
+        "additional_files": [
+          "assets/engine.elf",
+          "ui/index.html"
+        ]
       }
     }
   ]
