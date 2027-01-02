@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T05:02:20.305Z",
+  "generatedAt": "2027-01-02T06:05:57.480Z",
   "source": "index.txt",
   "plugins": [
     {
@@ -571,7 +571,7 @@
       "manifest": {
         "name": "甜蜜女友2导入器",
         "icon": "icon.png",
-        "version": "5.1.1",
+        "version": "5.1.3",
         "description": "内置《甜蜜女友2》三条个人线和补充剧情，可直接同步到手环或手表，管理存档、阅读统计与云存档。",
         "author": "其核",
         "website": "https://miband.qihe0507.top/",
@@ -1710,7 +1710,7 @@
         "id": "cn.qihe.cafestella.import",
         "name": "星光咖啡馆导入器",
         "icon": "icon.png",
-        "version": "5.1.1",
+        "version": "5.1.3",
         "description": "同步《星光咖啡馆与死神之蝶》补全资源包，并管理存档、云同步与阅读统计（API Level 5）",
         "author": "其核",
         "website": "https://miband.qihe0507.top/",
@@ -2852,7 +2852,7 @@
         "id": "studio.kerngame.sponsor.creator",
         "name": "Kern创作者中心",
         "icon": "icon.svg",
-        "version": "1.6.4",
+        "version": "1.6.5",
         "description": "申请付费 Kern 快应用授权，提交作品审核和月度赞助申报。",
         "author": "KernGameStudio",
         "website": "https://github.com/KernGameStudio/KernCreatorCenter_AstroBoxPlugin-release",
@@ -2896,7 +2896,7 @@
         "icon": "icon.png",
         "version": "1.1.0",
         "description": "Sends MP3 files from AstroBox to BandTune, the music player on the Xiaomi Band 10 NFC, deletes songs there, and sets its playlists, sound and headphones. 把 MP3 从 AstroBox 直接发送到手环 10 NFC 上的音乐播放器“随环听”，也可以批量删除歌曲、管理歌单、调整音频设置和连接耳机。",
-        "author": "jiazegao",
+        "author": "Hanjian",
         "website": "https://github.com/jiazegao/BandTune",
         "entry": "bandtune_plugin.wasm",
         "wasi_version": 3,
